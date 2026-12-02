@@ -14,6 +14,7 @@ import Register from "@/pages/Register";
 import ForgotPassword from "@/pages/ForgotPassword";
 import ResetPassword from "@/pages/ResetPassword";
 import AppLayout from "@/components/layout/AppLayout";
+import ReveillonLanding, { REVEILLON_PATH } from "@/components/reveillon/ReveillonLanding";
 const Dashboard = lazy(() => import("@/pages/Dashboard"));
 const Pipeline = lazy(() => import("@/pages/Pipeline"));
 const Clients = lazy(() => import("@/pages/Clients"));
@@ -75,8 +76,15 @@ const AuthenticatedApp = () => {
   }
 
   return (
+    <>
+    <ReveillonLanding
+      siteName="Toca Concierge"
+      utmSource="tocaconcierge"
+      theme={{ bar: "#1A1714", text: "#F2DEC4", buttonBg: "#F2DEC4", buttonText: "#1A1714" }}
+    />
     <Suspense fallback={<RouteFallback />}>
     <Routes>
+      <Route path={REVEILLON_PATH} element={<div />} />
       {/* Consentimento OAuth do servidor MCP — fora de qualquer guarda de auth,
           a própria página redireciona ao login quando não autenticada. */}
       {/* Site institucional estático (public/institucional/index.html),
@@ -147,6 +155,7 @@ const AuthenticatedApp = () => {
       <Route path="*" element={<PageNotFound />} />
     </Routes>
     </Suspense>
+    </>
   );
 };
 
