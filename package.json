@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/prerender-head.js",
     "lint": "eslint . --quiet && npm run i18n:check",
     "lint:fix": "eslint . --fix",
     "typecheck": "tsc -p ./jsconfig.json",
@@ -14,7 +14,8 @@
     "i18n:fill": "node scripts/i18n-fill.mjs",
     "test": "playwright test",
     "test:ui": "playwright test --ui",
-    "test:unit": "node --import ./tests/unit/register.mjs --test \"tests/unit/*.test.mjs\""
+    "test:unit": "node --import ./tests/unit/register.mjs --test \"tests/unit/*.test.mjs\"",
+    "prerender": "node scripts/prerender-head.js"
   },
   "dependencies": {
     "@base44/sdk": "^0.8.64",

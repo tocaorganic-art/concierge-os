@@ -1,0 +1,34 @@
+User-agent: *
+Allow: /
+Disallow: /portal
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /mfa
+Disallow: /dashboard
+Disallow: /oauth/
+Disallow: /clientes
+Disallow: /configuracoes
+Disallow: /connect
+Disallow: /despesas
+Disallow: /documentos
+Disallow: /faturamento
+Disallow: /kpis
+Disallow: /pipeline
+Disallow: /propostas
+Disallow: /relatorios
+Disallow: /agenda
+Disallow: /chat
+Disallow: /meu-
+Disallow: /obrigado
+Disallow: /home
+Disallow: /inicio
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://tocaconcierge.com.br/sitemap.xml
