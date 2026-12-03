@@ -13,6 +13,8 @@ import Login from "@/pages/Login";
 import Register from "@/pages/Register";
 import ForgotPassword from "@/pages/ForgotPassword";
 import ResetPassword from "@/pages/ResetPassword";
+import About from "@/pages/About";
+import Contact from "@/pages/Contact";
 import AppLayout from "@/components/layout/AppLayout";
 import ReveillonLanding, { REVEILLON_PATH } from "@/components/reveillon/ReveillonLanding";
 const Dashboard = lazy(() => import("@/pages/Dashboard"));
@@ -108,6 +110,10 @@ const AuthenticatedApp = () => {
       <Route path="/Nosso-Publico" element={<InstitucionalSection pageIndex={4} title="Toca Concierge — Nosso Público" />} />
       <Route path="/Proposta" element={<InstitucionalSection pageIndex={5} title="Toca Concierge — Proposta" />} />
       <Route path="/Reservar" element={<InstitucionalSection pageIndex={6} title="Toca Concierge — Reservar" />} />
+      {/* Páginas públicas de conteúdo, fora do iframe: é o texto delas que
+          robôs de busca (e IAs) conseguem ler, e que prova quem opera a Toca. */}
+      <Route path="/About" element={<About />} />
+      <Route path="/Contact" element={<Contact />} />
       <Route path="/FAQ" element={<InstitucionalSection pageIndex={7} title="Toca Concierge — FAQ" />} />
       <Route path="/oauth/consent" element={<OAuthConsent />} />
       <Route path="/obrigado" element={<Obrigado />} />
