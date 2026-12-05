@@ -8,7 +8,8 @@ export const base44 = createClient({
   appId,
   token,
   functionsVersion,
-  serverUrl: '',
+  // Vazio = mesmo domínio (Base44 publicado). Em Firebase Hosting, defina VITE_BASE44_BACKEND_URL=https://base44.app no build.
+  serverUrl: import.meta.env.VITE_BASE44_BACKEND_URL || '',
   requiresAuth: false,
   appBaseUrl
 });
