@@ -8,7 +8,7 @@ import { useLocation, useNavigate } from "react-router-dom";
 // Código idêntico em trancoso-resolve-base, trancoso-experience e concierge-os.
 export const REVEILLON_PATH = "/reveillon-trancoso-2027";
 export const REVEILLON_LABEL = "Réveillon Trancoso 2027";
-const LANDING_URL = "https://anonovotrancoso.base44.app/";
+const LANDING_URL = "https://trancosoeventos.com.br/";
 // 04/01/2027 00:00 em Brasília (UTC-3): a última noite é 03/01
 const FIM = Date.UTC(2027, 0, 4, 3, 0, 0);
 const CHAVE_FECHADO = "reveillon2027_entrou_no_site";
