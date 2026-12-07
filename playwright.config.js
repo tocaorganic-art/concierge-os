@@ -10,6 +10,8 @@ import { defineConfig } from '@playwright/test';
 // Este projeto não fixa o navegador a um caminho específico; em ambientes que
 // já definem PLAYWRIGHT_BROWSERS_PATH (como o sandbox usado para validar esta
 // suíte), o Playwright resolve o Chromium a partir dessa variável sozinho.
+const PORT = process.env.PW_PORT || 4173;
+
 export default defineConfig({
   testDir: './tests/institucional',
   fullyParallel: true,
@@ -19,13 +21,13 @@ export default defineConfig({
   reporter: 'list',
   timeout: 30_000,
   use: {
-    baseURL: 'http://localhost:4173',
+    baseURL: `http://localhost:${PORT}`,
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
   },
   webServer: {
-    command: 'npm run build && npm run preview -- --port 4173 --strictPort',
-    url: 'http://localhost:4173',
+    command: `npm run build && npm run preview -- --port ${PORT} --strictPort`,
+    url: `http://localhost:${PORT}`,
     reuseExistingServer: !process.env.CI,
     timeout: 180_000,
   },

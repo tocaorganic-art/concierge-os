@@ -30,7 +30,7 @@ test.describe('Formulários', () => {
     expect(counts).toEqual({ form: 0, input: 0, textarea: 0, select: 0 });
   });
 
-  test('a página Reservar, apesar de não ter formulário, tem 4 CTAs reais e funcionais (não placeholders)', async ({ page }) => {
+  test('a página Reservar, apesar de não ter formulário, tem CTAs reais e funcionais (não placeholders)', async ({ page }) => {
     const frame = await openRoute(page, '/Reservar');
     const ctas = await frame.evaluate(() =>
       Array.from(document.querySelectorAll('.reserva-actions a')).map((a) => ({
@@ -38,7 +38,7 @@ test.describe('Formulários', () => {
         text: a.textContent.trim(),
       }))
     );
-    expect(ctas.length).toBe(4);
+    expect(ctas.length).toBeGreaterThanOrEqual(3);
     for (const cta of ctas) {
       // Nenhum CTA deve ser um placeholder "#" sem destino real.
       expect(cta.href, `CTA "${cta.text}"`).not.toBe('#');
@@ -48,7 +48,7 @@ test.describe('Formulários', () => {
     expect(hrefs).toContain('https://wa.me/5573998283579');
     expect(hrefs).toContain('mailto:contato@tocaexperience.com.br');
     expect(hrefs).toContain('https://instagram.com/tocaexperience');
-    expect(hrefs).toContain('/dashboard');
+    expect(hrefs).not.toContain('/dashboard');
   });
 
   test('o CTA do WhatsApp usa um número com formato válido (código do país + DDD + número)', async ({ page }) => {

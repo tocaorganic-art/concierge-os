@@ -1,0 +1,18 @@
+rules_version = '2';
+// Vitrine pública: somente CRIAÇÃO de documentos nas coleções de leads e newsletter.
+// Nenhuma leitura, edição ou exclusão pelo cliente. Todo o resto fica negado.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /leads_concierge/{doc} {
+      allow create: if true;
+      allow read, update, delete: if false;
+    }
+    match /newsletter_concierge/{doc} {
+      allow create: if true;
+      allow read, update, delete: if false;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

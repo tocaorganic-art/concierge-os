@@ -8,26 +8,30 @@
   "orientation": "portrait",
   "background_color": "#0E1116",
   "theme_color": "#C9A84C",
-  "categories": ["business", "productivity", "travel"],
+  "categories": [
+    "business",
+    "productivity",
+    "travel"
+  ],
   "lang": "pt-BR",
   "dir": "ltr",
   "icons": [
     {
-      "src": "https://media.base44.com/images/public/6a1f06cb2529a2c8784acc2c/d02d9f6b3_generated_image.png",
-      "sizes": "192x192",
-      "type": "image/png",
+      "src": "/icon-app.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
       "purpose": "any"
     },
     {
-      "src": "https://media.base44.com/images/public/6a1f06cb2529a2c8784acc2c/d02d9f6b3_generated_image.png",
-      "sizes": "512x512",
-      "type": "image/png",
+      "src": "/icon-app.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
       "purpose": "any"
     },
     {
-      "src": "https://media.base44.com/images/public/6a1f06cb2529a2c8784acc2c/d02d9f6b3_generated_image.png",
-      "sizes": "512x512",
-      "type": "image/png",
+      "src": "/icon-app.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
       "purpose": "maskable"
     }
   ]
