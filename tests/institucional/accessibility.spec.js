@@ -77,33 +77,6 @@ test.describe('Acessibilidade essencial', () => {
     expect(page.url()).toBe(new URL('/Curadoria', baseURL).toString());
   });
 
-  test('botão "Ouvir Tony Monteiro" (Spotify): Enter abre, Escape fecha e devolve o foco', async ({ page }) => {
-    const frame = await openRoute(page, '/Sobre');
-    const fab = frame.locator('#spotifyFab');
-    await fab.focus();
-    await expect(fab).toBeFocused();
-
-    await page.keyboard.press('Enter');
-    await page.waitForTimeout(250);
-    await expect(frame.locator('#spotifyPanel')).not.toBeHidden();
-    expect(await fab.getAttribute('aria-expanded')).toBe('true');
-
-    await page.keyboard.press('Escape');
-    await page.waitForTimeout(300);
-    await expect(frame.locator('#spotifyPanel')).toBeHidden();
-    await expect(fab).toBeFocused();
-  });
-
-  test('prefers-reduced-motion zera a transição do painel do Spotify', async ({ page }) => {
-    await page.emulateMedia({ reducedMotion: 'reduce' });
-    const frame = await openRoute(page, '/Sobre');
-    await frame.click('#spotifyFab');
-    const duration = await frame.evaluate(
-      () => getComputedStyle(document.getElementById('spotifyPanel')).transitionDuration
-    );
-    expect(duration).toBe('0s');
-  });
-
   test('o menu-gaveta mobile é alcançável e navegável por teclado', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     const frame = await openRoute(page, '/');

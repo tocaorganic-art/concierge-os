@@ -11,8 +11,10 @@ import { fileURLToPath } from 'url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(__dirname, '..', 'dist');
 const BASE = 'https://tocaconcierge.com.br';
+// /institucional NÃO entra aqui: dist/institucional/index.html é o site estático
+// (copiado de public/) que o iframe carrega; sobrescrevê-lo com o shell do SPA
+// fazia o iframe mostrar a página 404.
 const ROUTES = [
-  { path: "/institucional", title: "Toca Concierge | Concierge de luxo em Trancoso, Bahia", description: "Concierge de alto padrão em Trancoso: villas e casas com equipe dedicada, chef particular, transfers, beach clubs e experiências exclusivas no Quadrado." },
   { path: "/Sobre", title: "Sobre o Toca Concierge | Trancoso, Bahia", description: "Quem somos: o Toca Concierge cuida da chegada à partida em Trancoso, com hospedagem de alto padrão, equipe na casa e curadoria de experiências." },
   { path: "/About", title: "About Toca Concierge | Luxury concierge in Trancoso, Brazil", description: "Luxury concierge in Trancoso, Bahia: high-end villas with dedicated staff, private chef, transfers, beach clubs and curated experiences." },
   { path: "/Contact", title: "Contato | Toca Concierge Trancoso", description: "Fale com o Toca Concierge: villas, equipe na casa, chef particular e experiências em Trancoso. Atendimento em português, espanhol e inglês." },
@@ -21,8 +23,7 @@ const ROUTES = [
   { path: "/Nossas-Experiencias", title: "Nossas experiências em Trancoso | Toca Concierge", description: "Experiências do Toca Concierge em Trancoso: dias de praia, jantares privados, passeios de barco, festas em villa e roteiros sob medida." },
   { path: "/Nosso-Publico", title: "Nosso público | Toca Concierge Trancoso", description: "Para quem viaja com família, recebe convidados ou realiza eventos privados em Trancoso: o padrão de atendimento do Toca Concierge." },
   { path: "/Proposta", title: "Proposta de concierge em Trancoso | Toca Concierge", description: "Peça uma proposta de concierge em Trancoso: hospedagem, equipe na casa, chef, transfers e experiências com orçamento sob medida." },
-  { path: "/Reservar", title: "Reservar | Toca Concierge Trancoso", description: "Reserve sua estadia com o Toca Concierge em Trancoso: casas de alto padrão, equipe dedicada e experiências exclusivas." },
-  { path: "/planos", title: "Planos de concierge em Trancoso | Toca Concierge", description: "Planos do Toca Concierge para villas e casas em Trancoso: gestão de equipe, hospedagem, experiências e atendimento dedicado." }
+  { path: "/Reservar", title: "Reservar | Toca Concierge Trancoso", description: "Reserve sua estadia com o Toca Concierge em Trancoso: casas de alto padrão, equipe dedicada e experiências exclusivas." }
 ];
 const NOINDEX = [];
 
