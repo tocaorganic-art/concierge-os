@@ -5,7 +5,7 @@ Estado (07/12/2026): vitrine pública estática. Sem Base44, painel, login, IA, 
 ## O que o site é
 1. Site institucional (`public/institucional/index.html`, aberto em iframe por rota real), páginas `/About` e `/Contact`, e 404 em pt-BR.
 2. `src/api/dataClient.js`: único ponto de dados. Só cria documentos em `leads_concierge` e `newsletter_concierge` (Firestore REST). Leitura, edição e exclusão não existem.
-3. `firestore.rules`: somente criação nessas duas coleções; todo o resto negado.
+3. `firestore.rules`: somente criação em `leads_concierge`, `newsletter_concierge`, `leads_experience` e `experience_newsletter` (o Firestore é compartilhado com o site Experience; o arquivo é idêntico nos dois repositórios); todo o resto negado.
 
 ## `firebase.json`
 1. Publica `dist` (saída de `npm run build`, que roda o prerender de head por rota).

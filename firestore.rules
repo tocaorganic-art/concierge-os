@@ -1,8 +1,18 @@
 rules_version = '2';
-// Vitrine pública: somente CRIAÇÃO de documentos nas coleções de leads e newsletter.
+// Projeto toca-eventos (Firestore compartilhado pelos dois sites).
+// Somente CRIAÇÃO de documentos nas coleções de leads e newsletter.
 // Nenhuma leitura, edição ou exclusão pelo cliente. Todo o resto fica negado.
+// Este arquivo é idêntico nos repositórios trancoso-experience e concierge-os.
 service cloud.firestore {
   match /databases/{database}/documents {
+    match /leads_experience/{doc} {
+      allow create: if true;
+      allow read, update, delete: if false;
+    }
+    match /experience_newsletter/{doc} {
+      allow create: if true;
+      allow read, update, delete: if false;
+    }
     match /leads_concierge/{doc} {
       allow create: if true;
       allow read, update, delete: if false;
