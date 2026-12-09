@@ -55,4 +55,17 @@ for (const r of ROUTES) {
   fs.writeFileSync(path.join(dir, 'index.html'), build(r));
   n++;
 }
-console.log(`prerender-head: ${n} rotas geradas`);
+
+// Rotas reais do app sem head proprio: recebem o shell (noindex) para que o
+// Firebase sirva 200 nelas e 404 de verdade em qualquer outra URL.
+const SHELL_ROUTES = ["/reveillon-trancoso-2027"];
+const noindexShell = src.replace('</head>', '    <meta name="robots" content="noindex, follow" />\n  </head>');
+for (const p of SHELL_ROUTES) {
+  const dir = path.join(DIST, p.replace(/^\//, ''));
+  if (fs.existsSync(path.join(dir, 'index.html'))) continue;
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), noindexShell);
+}
+// 404.html: o Firebase serve com status 404 quando nenhuma rota casa (o React mostra PageNotFound).
+fs.writeFileSync(path.join(DIST, '404.html'), noindexShell);
+console.log(`prerender-head: ${n} rotas geradas + shells + 404.html`);
