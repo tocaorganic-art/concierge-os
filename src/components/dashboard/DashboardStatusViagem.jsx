@@ -23,11 +23,11 @@ export const ETAPAS = [
 const ETAPAS_CURTAS = ["Proposta", "Destino", "Preparativos", "Tudo pronto", "Concluída"];
 
 const MENSAGENS = [
-  "Proposta recebida — vamos começar a planejar?",
-  "Destino confirmado — agora a contagem regressiva fica ainda mais especial.",
-  "Preparativos em andamento — estamos cuidando dos detalhes.",
-  "Tudo pronto — sua viagem está chegando!",
-  "Viagem concluída — esperamos que tenha sido inesquecível!",
+  "Proposta recebida: vamos começar a planejar?",
+  "Destino confirmado: agora a contagem regressiva fica ainda mais especial.",
+  "Preparativos em andamento: estamos cuidando dos detalhes.",
+  "Tudo pronto: sua viagem está chegando!",
+  "Viagem concluída: esperamos que tenha sido inesquecível!",
 ];
 
 // Slogan oficial da Toca (usado na chegada da viagem).
