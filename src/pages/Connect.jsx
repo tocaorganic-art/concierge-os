@@ -63,7 +63,7 @@ const CLIENTES = [
     nome: "ChatGPT",
     passos: (url) => (
       <>
-        <Passo numero="1">Em <strong>Apps</strong>, ative o <strong>Developer mode</strong>. O ChatGPT avisa que conexões externas podem executar ações nos seus dados — por isso, conecte apenas clientes em quem você confia.</Passo>
+        <Passo numero="1">Em <strong>Apps</strong>, ative o <strong>Developer mode</strong>. O ChatGPT avisa que conexões externas podem executar ações nos seus dados, por isso, conecte apenas clientes em quem você confia.</Passo>
         <Passo numero="2">Clique em <strong>Create app</strong>, dê um nome e cole a URL abaixo.</Passo>
         <Passo numero="3">Clique em <strong>Create</strong> e ative o app pelo compositor de mensagens antes de usar.</Passo>
       </>
@@ -75,7 +75,7 @@ const CLIENTES = [
     passos: (url) => (
       <>
         <Passo numero="1">Abra <strong>Settings</strong> → <strong>Tools &amp; Integrations</strong> → <strong>New MCP Server</strong>.</Passo>
-        <Passo numero="2">Isso abre o arquivo <code className="font-mono text-xs bg-muted px-1 rounded">mcp.json</code> — adicione uma entrada com <code className="font-mono text-xs bg-muted px-1 rounded">{"\"url\": \""}</code> + a URL abaixo e salve.</Passo>
+        <Passo numero="2">Isso abre o arquivo <code className="font-mono text-xs bg-muted px-1 rounded">mcp.json</code>, adicione uma entrada com <code className="font-mono text-xs bg-muted px-1 rounded">{"\"url\": \""}</code> + a URL abaixo e salve.</Passo>
         <Passo numero="3">Ative o servidor na lista.</Passo>
       </>
     ),
@@ -86,7 +86,7 @@ const CLIENTES = [
     passos: (url) => (
       <>
         <Passo numero="1">Copie a URL abaixo.</Passo>
-        <Passo numero="2">Adicione-a como servidor MCP do tipo <strong>streamable HTTP</strong> no seu cliente — nome e URL bastam na maioria deles.</Passo>
+        <Passo numero="2">Adicione-a como servidor MCP do tipo <strong>streamable HTTP</strong> no seu cliente, nome e URL bastam na maioria deles.</Passo>
         <Passo numero="3">Recarregue o cliente para ele carregar a lista de ferramentas.</Passo>
       </>
     ),
@@ -146,12 +146,12 @@ export default function Connect() {
         <p className="text-sm text-muted-foreground leading-relaxed">
           Como o acesso exige login, cada cliente faz um último passo: ele abre a página de consentimento deste app, onde você
           entra com sua própria conta e aprova o acesso. O assistente passa a agir <strong>como você</strong>, apenas com as
-          permissões da sua conta — nunca com acesso de outra pessoa.
+          permissões da sua conta, nunca com acesso de outra pessoa.
         </p>
         <div className="flex gap-3 p-3 rounded-lg bg-primary/5 border border-primary/20">
           <RefreshCw className="w-4 h-4 text-primary shrink-0 mt-0.5" />
           <p className="text-sm text-foreground/90 leading-relaxed">
-            <strong>Após atualizarmos o app:</strong> recarregue a conexão no seu cliente de IA — eles guardam a lista de
+            <strong>Após atualizarmos o app:</strong> recarregue a conexão no seu cliente de IA, eles guardam a lista de
             ferramentas em cache, e novas ferramentas só aparecem depois de atualizar (o cliente pedirá autorização de novo).
           </p>
         </div>

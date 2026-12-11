@@ -146,10 +146,10 @@ export default function Clients() {
                         <span className="font-medium text-sm text-foreground">{client.nome}</span>
                       </div>
                     </td>
-                    <td className="px-5 py-3.5 text-sm text-muted-foreground">{client.email || "—"}</td>
+                    <td className="px-5 py-3.5 text-sm text-muted-foreground">{client.email || "-"}</td>
                     <td className="px-5 py-3.5 text-sm text-muted-foreground font-mono">
                       <div className="flex items-center gap-2">
-                        <span>{client.telefone || "—"}</span>
+                        <span>{client.telefone || "-"}</span>
                         {client.telefone && (
                           <button onClick={(e) => { e.stopPropagation(); setWhatsappClient(client); }} className="text-green-400 hover:text-green-300 transition-colors" title="WhatsApp">
                             <MessageCircle className="w-3.5 h-3.5" />
@@ -157,9 +157,9 @@ export default function Clients() {
                         )}
                       </div>
                     </td>
-                    <td className="px-5 py-3.5">{client.tipo ? <StatusBadge status={client.tipo} /> : "—"}</td>
+                    <td className="px-5 py-3.5">{client.tipo ? <StatusBadge status={client.tipo} /> : "-"}</td>
                     <td className="px-5 py-3.5 text-right font-display font-semibold text-sm text-primary">
-                      {client.valor_total ? formatBRL(client.valor_total) : "—"}
+                      {client.valor_total ? formatBRL(client.valor_total) : "-"}
                     </td>
                   </tr>
                 ))}
@@ -189,7 +189,7 @@ export default function Clients() {
                   {client.tipo && <StatusBadge status={client.tipo} />}
                 </div>
                 <div className="flex items-center justify-between text-sm">
-                  <span className="text-muted-foreground font-mono text-xs">{client.telefone || "—"}</span>
+                  <span className="text-muted-foreground font-mono text-xs">{client.telefone || "-"}</span>
                   <div className="flex items-center gap-2">
                     {client.valor_total > 0 && (
                       <span className="font-display font-bold text-primary">{formatBRL(client.valor_total)}</span>

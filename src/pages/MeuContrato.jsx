@@ -170,7 +170,7 @@ export default function MeuContrato() {
               <p className="text-sm text-foreground">
                 {b.numero_parcela && b.total_parcelas ? t("common_parcela_label", { n: b.numero_parcela, total: b.total_parcelas }) : b.descricao}
               </p>
-              <p className="text-[11px] text-muted-foreground">{t("common_venc_label")} {b.data_vencimento ? new Date(b.data_vencimento).toLocaleDateString("pt-BR") : "—"}</p>
+              <p className="text-[11px] text-muted-foreground">{t("common_venc_label")} {b.data_vencimento ? new Date(b.data_vencimento).toLocaleDateString("pt-BR") : "-"}</p>
             </div>
             <span className="font-display font-semibold text-primary">{formatBRL(b.valor || 0)}</span>
           </div>

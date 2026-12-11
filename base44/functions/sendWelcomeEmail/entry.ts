@@ -40,7 +40,7 @@ const COPY = {
     stepsTitle: 'Como entrar em 3 passos:',
     steps: (email) => [
       'Clique em "Acessar meu Portal".',
-      `Entre com este e-mail (${email}) — use "Entrar com Google" ou crie sua senha no primeiro acesso.`,
+      `Entre com este e-mail (${email}), use "Entrar com Google" ou crie sua senha no primeiro acesso.`,
       'Pronto! Na primeira visita, um tour rápido mostra como tudo funciona.',
     ],
     findTitle: 'No seu Portal você encontra:',
@@ -68,7 +68,7 @@ const COPY = {
     stepsTitle: 'Cómo ingresar en 3 pasos:',
     steps: (email) => [
       'Haz clic en "Acceder a mi Portal".',
-      `Ingresa con este correo (${email}) — usa "Continuar con Google" o crea tu contraseña en el primer acceso.`,
+      `Ingresa con este correo (${email}), usa "Continuar con Google" o crea tu contraseña en el primer acceso.`,
       '¡Listo! En tu primera visita, un recorrido rápido te muestra cómo funciona todo.',
     ],
     findTitle: 'En tu Portal encontrarás:',
@@ -96,7 +96,7 @@ const COPY = {
     stepsTitle: 'Sign in in 3 steps:',
     steps: (email) => [
       'Click "Open my Portal".',
-      `Sign in with this email (${email}) — use "Continue with Google" or create your password on first access.`,
+      `Sign in with this email (${email}), use "Continue with Google" or create your password on first access.`,
       "Done! On your first visit, a quick tour shows you how everything works.",
     ],
     findTitle: "In your Portal you'll find:",

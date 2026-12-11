@@ -83,7 +83,7 @@ export default function Settings() {
     setTimeout(() => setSaved(false), 2000);
   };
 
-  const planLabel = { trial: "Trial (7 dias)", starter: "Starter", pro: "Pro", agency: "Agency" }[plan] || "—";
+  const planLabel = { trial: "Trial (7 dias)", starter: "Starter", pro: "Pro", agency: "Agency" }[plan] || "-";
 
   const handleChangePassword = async () => {
     if (!currentUser?.email || passwordResetStatus === "sending") return;
@@ -272,13 +272,13 @@ export default function Settings() {
 
                   if (status === "linked") {
                     await finalizarCliente();
-                    setInviteStatus(`Acesso liberado — ${emailNorm} agora entra como ${inviteType === "cliente" ? `cliente (${client?.nome || ""})` : "equipe"}.`);
+                    setInviteStatus(`Acesso liberado: ${emailNorm} agora entra como ${inviteType === "cliente" ? `cliente (${client?.nome || ""})` : "equipe"}.`);
                     setInviteEmail("");
                     setInviteClientId("");
                     return;
                   }
                   if (status === "admin_protected") {
-                    setInviteStatus(`${emailNorm} é admin da operação e não foi alterado — rebaixar um admin a cliente tira o acesso ao painel. Use outro e-mail ou o "Ver como cliente" da Visão Geral.`);
+                    setInviteStatus(`${emailNorm} é admin da operação e não foi alterado, rebaixar um admin a cliente tira o acesso ao painel. Use outro e-mail ou o "Ver como cliente" da Visão Geral.`);
                     return;
                   }
 
@@ -297,7 +297,7 @@ export default function Settings() {
                   }
                   await finalizarCliente();
                   setInviteStatus(inviteType === "cliente"
-                    ? `Convite enviado — ${client?.nome || emailNorm} vai cair direto no Portal do Cliente ao aceitar, e recebeu o email de boas-vindas.`
+                    ? `Convite enviado: ${client?.nome || emailNorm} vai cair direto no Portal do Cliente ao aceitar, e recebeu o email de boas-vindas.`
                     : "Convite de equipe enviado.");
                   setInviteEmail("");
                   setInviteClientId("");
@@ -371,7 +371,7 @@ export default function Settings() {
         <div className="space-y-3">
           <div>
             <Label className="text-xs font-mono uppercase tracking-wider text-muted-foreground">Email</Label>
-            <p className="text-sm text-foreground mt-1 font-mono">{currentUser?.email || "—"}</p>
+            <p className="text-sm text-foreground mt-1 font-mono">{currentUser?.email || "-"}</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-2 pt-2">
             <Button
@@ -388,7 +388,7 @@ export default function Settings() {
               )}
               Alterar senha
             </Button>
-            <Button variant="outline" size="sm" disabled title="Em breve — por ora, fale com o suporte para excluir a conta" className="gap-2 text-red-400/60 border-red-500/20 cursor-not-allowed">
+            <Button variant="outline" size="sm" disabled title="Em breve, por ora, fale com o suporte para excluir a conta" className="gap-2 text-red-400/60 border-red-500/20 cursor-not-allowed">
               <Trash2 className="w-3.5 h-3.5" /> Excluir conta <span className="text-[10px] font-mono uppercase text-muted-foreground">(em breve)</span>
             </Button>
           </div>

@@ -195,7 +195,7 @@ export default function ProposalFormDialog({ open, onOpenChange, proposal }) {
                   <LayoutTemplate className="w-4 h-4" />
                 </Button>
               </div>
-              <p className="text-[11px] text-muted-foreground mt-1.5">Preenche destino, serviços, observações, valor e pax — você ajusta o resto.</p>
+              <p className="text-[11px] text-muted-foreground mt-1.5">Preenche destino, serviços, observações, valor e pax, você ajusta o resto.</p>
             </div>
           )}
           <div className="grid grid-cols-2 gap-4">
@@ -286,7 +286,7 @@ export default function ProposalFormDialog({ open, onOpenChange, proposal }) {
                     ))}
                   </SelectContent>
                 </Select>
-                <p className="text-[11px] text-muted-foreground mt-1">Você define quando avançar — o cliente vê a fase atual no portal. Não avança sozinha.</p>
+                <p className="text-[11px] text-muted-foreground mt-1">Você define quando avançar, o cliente vê a fase atual no portal. Não avança sozinha.</p>
               </div>
             )}
             <div className="col-span-2">
@@ -297,7 +297,7 @@ export default function ProposalFormDialog({ open, onOpenChange, proposal }) {
                 onChange={(e) => setForm((f) => ({ ...f, data_validade: e.target.value }))}
                 className="mt-1.5 bg-secondary border-border"
               />
-              <p className="text-[11px] text-muted-foreground mt-1">Sem efeito depois de confirmada — só marca como expirada enquanto está em Lead/Proposta.</p>
+              <p className="text-[11px] text-muted-foreground mt-1">Sem efeito depois de confirmada, só marca como expirada enquanto está em Lead/Proposta.</p>
             </div>
             <div className="col-span-2">
               <div className="flex items-center justify-between">
@@ -413,7 +413,7 @@ export default function ProposalFormDialog({ open, onOpenChange, proposal }) {
                 </div>
                 {fornecedores.length === 0 ? (
                   <p className="text-[11px] text-muted-foreground bg-secondary border border-border rounded-lg px-3 py-2">
-                    Nenhum fornecedor lançado ainda — custo fechado, nunca visível ao cliente.
+                    Nenhum fornecedor lançado ainda, custo fechado, nunca visível ao cliente.
                   </p>
                 ) : (
                   <div className="space-y-1.5">

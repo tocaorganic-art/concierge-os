@@ -56,9 +56,9 @@ export default function BuscaIA({ clientId }) {
 
     linhas.push("== CONTRATO ==");
     if (proposta) {
-      linhas.push(`Destino: ${proposta.destino || "—"}`);
-      linhas.push(`Período: ${proposta.data_chegada || "—"} a ${proposta.data_saida || "—"}`);
-      linhas.push(`Status: ${proposta.status || "—"}`);
+      linhas.push(`Destino: ${proposta.destino || "-"}`);
+      linhas.push(`Período: ${proposta.data_chegada || "-"} a ${proposta.data_saida || "-"}`);
+      linhas.push(`Status: ${proposta.status || "-"}`);
       linhas.push(`Contrato assinado: ${proposta.contrato_assinado_url ? "sim" : "não"}`);
     } else {
       linhas.push("Nenhuma proposta/contrato encontrado.");
@@ -67,22 +67,22 @@ export default function BuscaIA({ clientId }) {
     linhas.push("\n== FINANCEIRO / FATURAMENTO ==");
     [...contrato, ...adicionais, ...caucao].forEach((b) => {
       const saldo = Math.max(0, saldoDevedor(b, recebimentos));
-      linhas.push(`- ${b.descricao || "Cobrança"}: ${formatBRL(b.valor || 0)}, status ${b.status}, saldo em aberto ${formatBRL(saldo)}, vencimento ${b.data_vencimento || "—"}`);
+      linhas.push(`- ${b.descricao || "Cobrança"}: ${formatBRL(b.valor || 0)}, status ${b.status}, saldo em aberto ${formatBRL(saldo)}, vencimento ${b.data_vencimento || "-"}`);
     });
 
     linhas.push("\n== PEDIDOS ==");
     pedidos.slice(0, 20).forEach((p) => {
-      linhas.push(`- [${p.tipo}] ${p.titulo} — status ${p.status}${p.resposta_concierge ? ` — resposta: ${p.resposta_concierge}` : ""}`);
+      linhas.push(`- [${p.tipo}] ${p.titulo}, status ${p.status}${p.resposta_concierge ? `, resposta: ${p.resposta_concierge}` : ""}`);
     });
 
     linhas.push("\n== MEU GRUPO ==");
     hospedes.forEach((h) => {
-      linhas.push(`- ${h.nome} ${h.sobrenome || ""}: chegada ${h.data_chegada || "—"} ${h.horario_chegada || ""} (${h.aerolinea_chegada || "—"}), saída ${h.data_saida || "—"} ${h.horario_saida || ""}, dorme em: ${h.pernoita_em || "—"}`);
+      linhas.push(`- ${h.nome} ${h.sobrenome || ""}: chegada ${h.data_chegada || "-"} ${h.horario_chegada || ""} (${h.aerolinea_chegada || "-"}), saída ${h.data_saida || "-"} ${h.horario_saida || ""}, dorme em: ${h.pernoita_em || "-"}`);
     });
 
     linhas.push("\n== AGENDA ==");
     tasks.forEach((t) => {
-      linhas.push(`- ${t.titulo || t.tipo || "Tarefa"} em ${t.data || "—"} ${t.horario || ""} — status ${t.status || "—"}`);
+      linhas.push(`- ${t.titulo || t.tipo || "Tarefa"} em ${t.data || "-"} ${t.horario || ""}, status ${t.status || "-"}`);
     });
 
     return linhas.join("\n");

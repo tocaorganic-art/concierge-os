@@ -64,17 +64,17 @@ export default async function (req) {
     let enviados = 0;
     for (const b of alvos) {
       const urgencia = b._dias === 0 ? 'VENCE HOJE' : `vence em ${b._dias} dia${b._dias > 1 ? 's' : ''}`;
-      const assunto = `[INTERNO] Pagamento pendente — ${b.client_nome} — ${urgencia}`;
+      const assunto = `[INTERNO] Pagamento pendente: ${b.client_nome}: ${urgencia}`;
       const linkDashboard = 'https://tocaconciergeos.base44.app/faturamento';
       const corpo = [
         `Cliente: ${b.client_nome}`,
-        `Descrição: ${b.descricao || '—'}`,
+        `Descrição: ${b.descricao || '-'}`,
         `Valor: R$ ${Number(b.valor || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2 })}`,
         `Saldo em aberto: R$ ${b._saldo.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}`,
         `Vencimento: ${b.data_vencimento}`,
         `Status: ${urgencia}`,
         '',
-        `Link do Faturamento (uso interno — não envie este link/e-mail ao cliente): ${linkDashboard}`,
+        `Link do Faturamento (uso interno, não envie este link/e-mail ao cliente): ${linkDashboard}`,
         '',
         'Este alerta é interno e gerado automaticamente pelo Concierge OS (2 dias antes até o dia do vencimento). Clientes nunca recebem este e-mail.',
       ].join('\n');
@@ -84,7 +84,7 @@ export default async function (req) {
           to,
           subject: assunto,
           body: corpo,
-          from_name: 'Toca Concierge OS — Alerta interno',
+          from_name: 'Toca Concierge OS, Alerta interno',
         });
         enviados += 1;
       }

@@ -316,7 +316,7 @@ export default function Billing() {
           icon={AlertCircle}
           trendLabel={overdueCount > 0 ? `${overdueCount} cobrança${overdueCount > 1 ? "s" : ""}` : undefined}
         />
-        <KpiCard title="Índice de Recebimento" value={indice === null ? "—" : `${indice}%`} icon={TrendingUp} />
+        <KpiCard title="Índice de Recebimento" value={indice === null ? "-" : `${indice}%`} icon={TrendingUp} />
         {categoriasDisponiveis.some((c) => c.trim().toLowerCase() === "reserva financeira") && (
           <KpiCard title={translateCategoria("Reserva Financeira", lang)} value={formatBRL(reservaFinanceira)} icon={Wallet} />
         )}
@@ -399,7 +399,7 @@ export default function Billing() {
                       >
                         <td className="px-5 py-3.5 text-sm font-medium text-foreground">{b.client_nome}</td>
                         <td className="px-5 py-3.5 text-sm text-muted-foreground">
-                          {b.descricao || "—"}
+                          {b.descricao || "-"}
                           {b.categoria && (
                             <span className="ml-2 inline-flex items-center text-[10px] font-mono uppercase tracking-wider text-primary bg-primary/10 px-1.5 py-0.5 rounded-full border border-primary/20">
                               {translateCategoria(b.categoria, lang)}
@@ -423,7 +423,7 @@ export default function Billing() {
                           {b.natureza === "honorario" ? "Honorário" : b.natureza === "repasse" ? "Repasse" : "A classificar"}
                         </td>
                         <td className="px-5 py-3.5 text-sm text-muted-foreground font-mono">
-                          {b.data_vencimento ? new Date(b.data_vencimento).toLocaleDateString("pt-BR") : "—"}
+                          {b.data_vencimento ? new Date(b.data_vencimento).toLocaleDateString("pt-BR") : "-"}
                         </td>
                         <td className="px-5 py-3.5"><StatusBadge status={b.statusCalc} /></td>
                         <td className="px-5 py-3.5 text-right font-mono text-sm text-muted-foreground">
@@ -457,8 +457,8 @@ export default function Billing() {
                                 {recebimentosDaCobranca.map((r) => (
                                   <div key={r.id} className="flex items-center justify-between text-xs">
                                     <span className={r.valor < 0 ? "text-red-400" : "text-foreground"}>
-                                      {r.estorno_de_id ? "Estorno" : "Recebido"} · {new Date(r.data_recebimento).toLocaleDateString("pt-BR")} · {r.metodo || "—"}
-                                      {r.motivo_estorno && <span className="text-muted-foreground"> — {r.motivo_estorno}</span>}
+                                      {r.estorno_de_id ? "Estorno" : "Recebido"} · {new Date(r.data_recebimento).toLocaleDateString("pt-BR")} · {r.metodo || "-"}
+                                      {r.motivo_estorno && <span className="text-muted-foreground">: {r.motivo_estorno}</span>}
                                     </span>
                                     <div className="flex items-center gap-2">
                                       <span className={`font-mono font-semibold ${r.valor < 0 ? "text-red-400" : "text-green-400"}`}>
@@ -509,7 +509,7 @@ export default function Billing() {
                   <div>
                     <p className="font-mono text-[11px] text-muted-foreground uppercase tracking-wider">Saldo / Vencimento</p>
                     <p className="text-sm text-foreground font-mono">
-                      {formatBRL(b.saldo)} · {b.data_vencimento ? new Date(b.data_vencimento).toLocaleDateString("pt-BR") : "—"}
+                      {formatBRL(b.saldo)} · {b.data_vencimento ? new Date(b.data_vencimento).toLocaleDateString("pt-BR") : "-"}
                     </p>
                   </div>
                   <p className="font-display font-bold text-primary text-lg">

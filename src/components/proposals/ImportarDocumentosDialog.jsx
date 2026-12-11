@@ -45,7 +45,7 @@ export default function ImportarDocumentosDialog({ open, onOpenChange, proposal,
         file,
         relativePath,
         destino: detectado?.destino || "ignorar",
-        label: detectado?.label || "Não reconhecido — escolha manualmente",
+        label: detectado?.label || "Não reconhecido, escolha manualmente",
         publico: detectado?.publico ?? false,
       };
     });
@@ -141,7 +141,7 @@ export default function ImportarDocumentosDialog({ open, onOpenChange, proposal,
               <FolderOpen className="w-4 h-4" /> Selecionar pasta do contrato
             </Button>
             <p className="text-xs text-muted-foreground mt-3">
-              Selecione a pasta com as subpastas 01_ a 05_ — a classificação por destino é sugerida automaticamente pelo nome da subpasta.
+              Selecione a pasta com as subpastas 01_ a 05_, a classificação por destino é sugerida automaticamente pelo nome da subpasta.
             </p>
           </div>
         ) : (
@@ -177,7 +177,7 @@ export default function ImportarDocumentosDialog({ open, onOpenChange, proposal,
                 <AlertTriangle className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" />
                 <div className="text-xs text-amber-200">
                   <p className="mb-2">
-                    Este ambiente não tem upload privado confirmado — os links gerados para os documentos "só admin" são públicos-não-listados
+                    Este ambiente não tem upload privado confirmado, os links gerados para os documentos "só admin" são públicos-não-listados
                     (qualquer pessoa com o link exato consegue abrir, mesmo sem estar logada). Não são indexados nem exibidos na tela do cliente.
                   </p>
                   <label className="flex items-center gap-2 cursor-pointer">

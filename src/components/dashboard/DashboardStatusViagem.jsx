@@ -64,7 +64,7 @@ function ControleEtapaAdmin({ proposta, atual }) {
   return (
     <div className="mt-5 pt-4 border-t border-border/60">
       <p className="text-[10px] font-mono uppercase tracking-wider text-muted-foreground mb-2">
-        Painel do admin — definir etapa (o cliente vê só o resultado)
+        Painel do admin, definir etapa (o cliente vê só o resultado)
       </p>
       <div className="flex items-center gap-2">
         <Button

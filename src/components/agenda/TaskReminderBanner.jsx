@@ -36,7 +36,7 @@ export default function TaskReminderBanner({ tasks }) {
           {mins === 0 ? t("agenda_reminder_now") : t("agenda_reminder_in_min", { mins })}
         </span>
         <span className="text-sm text-amber-200/80 ml-2 truncate">{task.titulo}</span>
-        {task.client_nome && <span className="text-xs text-amber-200/60 ml-2">— {task.client_nome}</span>}
+        {task.client_nome && <span className="text-xs text-amber-200/60 ml-2">· {task.client_nome}</span>}
       </div>
       <span className="font-mono text-xs text-amber-400 flex-shrink-0">{task.horario}</span>
     </div>

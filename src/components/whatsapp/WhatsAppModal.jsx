@@ -138,7 +138,7 @@ export default function WhatsAppModal({ open, onOpenChange, client_nome, telefon
               </Button>
             )}
             {!telefone && message && (
-              <p className="text-xs text-muted-foreground self-center">Sem telefone cadastrado — copie a mensagem</p>
+              <p className="text-xs text-muted-foreground self-center">Sem telefone cadastrado, copie a mensagem</p>
             )}
           </div>
         </div>

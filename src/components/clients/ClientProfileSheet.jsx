@@ -199,7 +199,7 @@ export default function ClientProfileSheet({ client, onClose, onEdit }) {
       <Dialog open={!!previewHtml} onOpenChange={(v) => !v && setPreviewHtml(null)}>
         <DialogContent className="bg-card border-border max-w-2xl">
           <DialogHeader>
-            <DialogTitle className="font-display text-lg">Pré-visualização — email de boas-vindas</DialogTitle>
+            <DialogTitle className="font-display text-lg">Pré-visualização, email de boas-vindas</DialogTitle>
           </DialogHeader>
           {previewHtml && (
             <iframe
