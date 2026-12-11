@@ -78,7 +78,7 @@ export default function ConciergeKPIs() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div className="bg-card border border-border rounded-2xl p-5">
-          <h2 className="text-sm font-semibold text-foreground mb-4">Pedidos — últimos 7 dias</h2>
+          <h2 className="text-sm font-semibold text-foreground mb-4">Pedidos, últimos 7 dias</h2>
           <ResponsiveContainer width="100%" height={160}>
             <AreaChart data={last7}>
               <defs>
@@ -123,7 +123,7 @@ export default function ConciergeKPIs() {
       </div>
 
       {/* "Distribuição por plano" (Essencial/Premium/Black) escondida de
-          proposito — lia UserProfile.plan_id/subscription_status do mesmo
+          proposito, lia UserProfile.plan_id/subscription_status do mesmo
           sistema de assinatura de consumidor final que /planos usava (sobra
           de template, nunca foi o sistema real deste app), entao sempre
           mostrava tudo zerado. Ver PR da Fase 2 / docs do achado na

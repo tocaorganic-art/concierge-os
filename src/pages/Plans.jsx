@@ -46,7 +46,7 @@ const FEATURES_TABLE = [
 
 const FAQS = [
   { q: "Posso cancelar a qualquer momento?", a: "Sim, sem multa ou fidelidade. Cancele quando quiser diretamente nas configurações." },
-  { q: "O que acontece após o trial?", a: "Você escolhe um plano ou sua conta entra em modo pausa — seus dados ficam salvos." },
+  { q: "O que acontece após o trial?", a: "Você escolhe um plano ou sua conta entra em modo pausa, seus dados ficam salvos." },
   { q: "Aceita cupom de desconto?", a: "Sim! Insira o código no checkout ao assinar qualquer plano." },
   { q: "Plano Black tem limite de solicitações?", a: "Não. Concierge dedicado disponível 24h para todas as suas necessidades." },
 ];
@@ -172,7 +172,7 @@ export default function Plans() {
           Seu concierge pessoal para viver o destino
         </h1>
         <p className="text-muted-foreground text-sm md:text-base max-w-xl mx-auto">
-          Não apenas visitar — <em>viver</em>. Curadoria, conveniência e experiências exclusivas.
+          Não apenas visitar, <em>viver</em>. Curadoria, conveniência e experiências exclusivas.
           7 dias grátis em todos os planos.
         </p>
 

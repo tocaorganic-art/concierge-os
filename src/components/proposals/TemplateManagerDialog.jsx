@@ -127,7 +127,7 @@ export default function TemplateManagerDialog({ open, onOpenChange }) {
               <div className="flex justify-center py-8"><Loader2 className="w-5 h-5 animate-spin text-primary" /></div>
             ) : templates.length === 0 ? (
               <p className="text-sm text-muted-foreground bg-secondary border border-border rounded-lg px-3 py-3">
-                Nenhum template ainda — crie um com os serviços que você mais usa e reaproveite em toda proposta nova.
+                Nenhum template ainda, crie um com os serviços que você mais usa e reaproveite em toda proposta nova.
               </p>
             ) : (
               templates.map((tpl) => (

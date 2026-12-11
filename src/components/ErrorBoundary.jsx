@@ -35,7 +35,7 @@ export default class ErrorBoundary extends React.Component {
         <div className="fixed inset-0 flex flex-col items-center justify-center gap-4 bg-background px-6 text-center">
           <p className="text-foreground font-medium">Algo deu errado ao carregar o Concierge OS.</p>
           <p className="text-sm text-muted-foreground max-w-sm">
-            Nada foi perdido — só essa tela travou. Tente recarregar ou voltar para a Visão Geral.
+            Nada foi perdido, só essa tela travou. Tente recarregar ou voltar para a Visão Geral.
           </p>
           <div className="flex items-center gap-3">
             <button

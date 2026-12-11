@@ -30,7 +30,7 @@ const SCHEMA_EXTRACAO = {
     valor_total: { type: "number", description: "Valor total do contrato" },
     parcelas: {
       type: "array",
-      description: "Parcelas de pagamento — uma por data de vencimento distinta (ex: sinal na assinatura, 2º pagamento)",
+      description: "Parcelas de pagamento, uma por data de vencimento distinta (ex: sinal na assinatura, 2º pagamento)",
       items: {
         type: "object",
         properties: {
@@ -57,7 +57,7 @@ const SCHEMA_EXTRACAO = {
     data_assinatura: { type: "string", format: "date", description: "Data de assinatura do contrato (página de firmas)" },
     alertas_contratuais: {
       type: "array",
-      description: "Alertas operacionais/financeiros derivados de cláusulas de risco do contrato — capacidade máxima, restrições de barulho/festas, condições de checkout, multa/rescisão, risco fiscal, autorização necessária de terceiros, etc. Um item por cláusula de risco relevante; vazio se não houver nenhuma.",
+      description: "Alertas operacionais/financeiros derivados de cláusulas de risco do contrato, capacidade máxima, restrições de barulho/festas, condições de checkout, multa/rescisão, risco fiscal, autorização necessária de terceiros, etc. Um item por cláusula de risco relevante; vazio se não houver nenhuma.",
       items: {
         type: "object",
         properties: {
@@ -71,7 +71,7 @@ const SCHEMA_EXTRACAO = {
   },
 };
 
-function LinhaCampo({ label, valorAtual, valorNovo, formatar = (v) => v ?? "—", diferente }) {
+function LinhaCampo({ label, valorAtual, valorNovo, formatar = (v) => v ?? "-", diferente }) {
   if (valorNovo === undefined || valorNovo === null || valorNovo === "") return null;
   return (
     <div className="flex items-start justify-between gap-3 py-1.5 border-b border-border/60 last:border-0">
@@ -184,38 +184,38 @@ export default function LeituraContratoModal({ open, onOpenChange, proposal, onC
         const tarefas = [];
         if (dados.checkin_data) {
           tarefas.push({
-            titulo: `Check-in — ${proposal.client_nome}`,
+            titulo: `Check-in: ${proposal.client_nome}`,
             tipo: "operacao",
             data: dados.checkin_data,
             ...(dados.checkin_hora ? { horario: dados.checkin_hora } : {}),
             client_id: proposal.client_id,
             client_nome: proposal.client_nome,
             visivel_cliente: true,
-            descricao: `Check-in conforme contrato assinado — ${dados.propriedade_destino || proposal.destino || ""}`,
+            descricao: `Check-in conforme contrato assinado: ${dados.propriedade_destino || proposal.destino || ""}`,
           });
         }
         if (dados.checkout_data) {
           tarefas.push({
-            titulo: `Check-out — ${proposal.client_nome}`,
+            titulo: `Check-out: ${proposal.client_nome}`,
             tipo: "operacao",
             data: dados.checkout_data,
             ...(dados.checkout_hora ? { horario: dados.checkout_hora } : {}),
             client_id: proposal.client_id,
             client_nome: proposal.client_nome,
             visivel_cliente: true,
-            descricao: `Check-out conforme contrato assinado — ${dados.propriedade_destino || proposal.destino || ""}`,
+            descricao: `Check-out conforme contrato assinado: ${dados.propriedade_destino || proposal.destino || ""}`,
           });
         }
         (dados.parcelas || []).forEach((p, i) => {
           if (!p.data_vencimento) return;
           tarefas.push({
-            titulo: `Pagamento ${p.descricao || `parcela ${i + 1}`} — ${proposal.client_nome}`,
+            titulo: `Pagamento ${p.descricao || `parcela ${i + 1}`}: ${proposal.client_nome}`,
             tipo: "operacao",
             data: p.data_vencimento,
             client_id: proposal.client_id,
             client_nome: proposal.client_nome,
             visivel_cliente: false,
-            descricao: `${p.descricao || "Parcela"}: ${formatBRL(p.valor || 0)} — lembrete gerado a partir do contrato assinado.`,
+            descricao: `${p.descricao || "Parcela"}: ${formatBRL(p.valor || 0)}, lembrete gerado a partir do contrato assinado.`,
           });
         });
         if (tarefas.length > 0) await Promise.all(tarefas.map((t) => base44.entities.Task.create(t)));
@@ -233,7 +233,7 @@ export default function LeituraContratoModal({ open, onOpenChange, proposal, onC
             proposal_id: proposal.id,
             numero_parcela: i + 1,
             total_parcelas: parcelasDivididas.length,
-            descricao: `Pagamento cliente — parcela ${i + 1} (contrato IA)`,
+            descricao: `Pagamento cliente, parcela ${i + 1} (contrato IA)`,
             valor: p.valor,
             // Status sempre pendente: marcar como recebido é decisão humana
             // (lançamento no ledger de Recebimento), nunca automática.
@@ -290,8 +290,8 @@ export default function LeituraContratoModal({ open, onOpenChange, proposal, onC
   const temFornecedor = contratosFornecedor.length > 0 && custoPendente > 0;
   const podeGerarCobrancas = temFornecedor && parcelasDivididas.length > 0;
 
-  const n = (v) => (v || v === 0 ? formatBRL(v) : "—");
-  const d = (v) => (v ? new Date(v + "T00:00:00").toLocaleDateString("pt-BR") : "—");
+  const n = (v) => (v || v === 0 ? formatBRL(v) : "-");
+  const d = (v) => (v ? new Date(v + "T00:00:00").toLocaleDateString("pt-BR") : "-");
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>

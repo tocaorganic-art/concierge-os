@@ -81,7 +81,7 @@ export default function ContratoFornecedorFormDialog({ open, onOpenChange, contr
           <Textarea placeholder="Observações (parcelas, condições, alertas...)" value={form.observacoes} onChange={(e) => set("observacoes", e.target.value)} className="resize-none min-h-[72px]" />
 
           <p className="text-[11px] text-muted-foreground">
-            Nunca aparece pro cliente — uso interno, pra calcular sua margem nesta viagem.
+            Nunca aparece pro cliente, uso interno, pra calcular sua margem nesta viagem.
           </p>
 
           <div className="flex gap-2 pt-1">

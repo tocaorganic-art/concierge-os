@@ -114,7 +114,7 @@ Cada recomendação tem: titulo (curto), descricao (acionável, 1-2 frases) e ti
       };
     } else if (type === "chat") {
       const { messages: chatHistory, user_context } = payload;
-      const systemPrompt = `Você é a Toca TrIA, a assistente de IA do Concierge OS — uma plataforma para operadores de turismo de luxo e concierge no Brasil.
+      const systemPrompt = `Você é a Toca TrIA, a assistente de IA do Concierge OS, uma plataforma para operadores de turismo de luxo e concierge no Brasil.
 
 Você ajuda com:
 - Criação e melhoria de propostas comerciais

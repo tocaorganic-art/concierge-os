@@ -109,7 +109,7 @@ export default function Despesas() {
     <div>
       <PageHeader
         title="Despesas"
-        subtitle="Custos por cliente/evento — imóvel, equipe, transporte e outros"
+        subtitle="Custos por cliente/evento, imóvel, equipe, transporte e outros"
         action={
           <Button onClick={() => { setEditExpense(null); setShowForm(true); }} className="hidden md:flex bg-primary text-primary-foreground hover:bg-primary/90 gap-2">
             <Plus className="w-4 h-4" /> Nova Despesa
@@ -197,12 +197,12 @@ export default function Despesas() {
                       <td className="px-5 py-3.5 text-sm text-muted-foreground">
                         <div className="flex items-center gap-1.5">
                           <Icon className="w-3.5 h-3.5 flex-shrink-0 text-muted-foreground/70" />
-                          <span className="truncate max-w-[260px]">{e.descricao || e.fornecedor || "—"}</span>
+                          <span className="truncate max-w-[260px]">{e.descricao || e.fornecedor || "-"}</span>
                           {e.origem === "ia_nota_fiscal" && <Sparkles className="w-3 h-3 text-primary flex-shrink-0" />}
                         </div>
                       </td>
                       <td className="px-5 py-3.5 text-sm text-muted-foreground font-mono">
-                        {e.data_despesa ? new Date(e.data_despesa).toLocaleDateString("pt-BR") : "—"}
+                        {e.data_despesa ? new Date(e.data_despesa).toLocaleDateString("pt-BR") : "-"}
                       </td>
                       <td className="px-5 py-3.5 text-right">
                         <p className="font-display font-semibold text-sm text-primary">{formatBRL(e.valor || 0)}</p>
@@ -235,14 +235,14 @@ export default function Despesas() {
                       <p className="font-medium text-foreground text-sm">{e.client_nome}</p>
                       <div className="flex items-center gap-1.5 mt-0.5 text-xs text-muted-foreground">
                         <Icon className="w-3 h-3" />
-                        <span className="truncate max-w-[180px]">{e.descricao || e.fornecedor || "—"}</span>
+                        <span className="truncate max-w-[180px]">{e.descricao || e.fornecedor || "-"}</span>
                       </div>
                     </div>
                     <CategoryBadge categoria={e.categoria} />
                   </div>
                   <div className="flex items-center justify-between mt-3">
                     <p className="text-xs text-muted-foreground font-mono">
-                      {e.data_despesa ? new Date(e.data_despesa).toLocaleDateString("pt-BR") : "—"}
+                      {e.data_despesa ? new Date(e.data_despesa).toLocaleDateString("pt-BR") : "-"}
                     </p>
                     <div className="text-right">
                       <p className="font-display font-bold text-primary text-lg">{formatBRL(e.valor || 0)}</p>

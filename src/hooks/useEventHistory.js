@@ -24,20 +24,20 @@ export function formatHistoryEntry(entry) {
   const quem = entry.usuario_nome || "Equipe";
   switch (entry.tipo) {
     case "status":
-      return `${quem} mudou o status de "${entry.valor_anterior}" para "${entry.valor_novo}" — ${quando}`;
+      return `${quem} mudou o status de "${entry.valor_anterior}" para "${entry.valor_novo}": ${quando}`;
     case "responsavel":
-      return `${quem} atribuiu o responsável para "${entry.valor_novo}" — ${quando}`;
+      return `${quem} atribuiu o responsável para "${entry.valor_novo}": ${quando}`;
     case "observacao":
-      return `${quem} editou a observação — ${quando}`;
+      return `${quem} editou a observação: ${quando}`;
     case "foto":
-      return `${quem} adicionou uma foto — ${quando}`;
+      return `${quem} adicionou uma foto: ${quando}`;
     case "comentario":
-      return `${quem} comentou — ${quando}`;
+      return `${quem} comentou: ${quando}`;
     case "checklist":
-      return `${quem} atualizou o checklist ("${entry.valor_novo}") — ${quando}`;
+      return `${quem} atualizou o checklist ("${entry.valor_novo}"): ${quando}`;
     case "criacao":
-      return `${quem} criou o evento — ${quando}`;
+      return `${quem} criou o evento: ${quando}`;
     default:
-      return `${quem} editou "${entry.campo}" — ${quando}`;
+      return `${quem} editou "${entry.campo}": ${quando}`;
   }
 }

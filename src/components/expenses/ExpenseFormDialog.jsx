@@ -295,7 +295,7 @@ export default function ExpenseFormDialog({ open, onOpenChange, expense, default
           )}
           {uploadError && <p className="text-xs text-red-400 mt-2">{uploadError}</p>}
           {!form.comprovante_url && !uploading && (
-            <p className="text-[11px] text-muted-foreground text-center mt-1">A IA preenche fornecedor, valor, data e categoria automaticamente — e cria a categoria se ela ainda não existir</p>
+            <p className="text-[11px] text-muted-foreground text-center mt-1">A IA preenche fornecedor, valor, data e categoria automaticamente, e cria a categoria se ela ainda não existir</p>
           )}
         </div>
 
@@ -380,7 +380,7 @@ export default function ExpenseFormDialog({ open, onOpenChange, expense, default
           {isAdmin && (
             <div className="rounded-xl border border-primary/20 bg-primary/5 p-3 space-y-3">
               <p className="flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-primary">
-                <Lock className="w-3 h-3" /> Admin Master — só você vê isso
+                <Lock className="w-3 h-3" /> Admin Master, só você vê isso
               </p>
               <div className="grid grid-cols-2 gap-4">
                 <div>
@@ -392,20 +392,20 @@ export default function ExpenseFormDialog({ open, onOpenChange, expense, default
                   <Input type="number" step="0.01" value={form.margem_admin !== "" ? form.margem_admin : (margemSugerida ?? "")} onChange={(e) => setForm((f) => ({ ...f, margem_admin: e.target.value }))} className="mt-1.5 bg-secondary border-border" placeholder={margemSugerida !== null ? `Sugerido: ${margemSugerida}` : "0.00"} />
                 </div>
               </div>
-              <p className="text-[11px] text-muted-foreground">Equipe e cliente só enxergam o preço cheio (ou o que for exposto na proposta/fatura) — este campo nunca aparece pra eles.</p>
+              <p className="text-[11px] text-muted-foreground">Equipe e cliente só enxergam o preço cheio (ou o que for exposto na proposta/fatura), este campo nunca aparece pra eles.</p>
             </div>
           )}
 
           {/* Achado de auditoria (0.B): Expense (custo interno) e Billing (cobrança
-              do cliente) são entidades independentes, sem vínculo — excluir esta
+              do cliente) são entidades independentes, sem vínculo, excluir esta
               despesa NUNCA cancela uma cobrança lançada separadamente em
               Faturamento para o mesmo custo. Isso gerou confusão real: um custo
               foi excluído aqui esperando que a cobrança do cliente sumisse
               junto, e ela continuou lá (correta, já que ninguém pediu pra
-              cancelá-la) — só que sem essa explicação, pareceu um bug. */}
+              cancelá-la), só que sem essa explicação, pareceu um bug. */}
           {isAdmin && expense && confirmingDelete && (
             <p className="text-[11px] text-warning bg-warning/10 border border-warning/25 rounded-lg px-3 py-2 -mt-1 mb-1">
-              Isso exclui só este lançamento interno. Se o cliente tem uma cobrança lançada em Faturamento para este mesmo custo, ela não é afetada — cancele-a separadamente lá, se for o caso.
+              Isso exclui só este lançamento interno. Se o cliente tem uma cobrança lançada em Faturamento para este mesmo custo, ela não é afetada, cancele-a separadamente lá, se for o caso.
             </p>
           )}
           <div className="sticky bottom-0 -mx-6 -mb-6 px-6 pb-6 pt-4 mt-2 bg-card border-t border-border flex justify-between gap-3 z-10">

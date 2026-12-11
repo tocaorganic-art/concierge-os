@@ -214,7 +214,7 @@ export default function Proposals() {
                     <span className="flex items-center gap-1.5 text-xs">
                       <Calendar className="w-3.5 h-3.5" />
                       {new Date(p.data_chegada + "T00:00:00").toLocaleDateString(safeLocaleDate(t))}
-                      {p.data_saida && ` — ${new Date(p.data_saida + "T00:00:00").toLocaleDateString(safeLocaleDate(t))}`}
+                      {p.data_saida && `: ${new Date(p.data_saida + "T00:00:00").toLocaleDateString(safeLocaleDate(t))}`}
                     </span>
                   )}
                   {p.num_pax > 0 && <span className="font-mono text-xs">{p.num_pax} pax</span>}

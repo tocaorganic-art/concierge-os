@@ -103,17 +103,17 @@ export default function ProposalPdfButton({ proposal, variant = "ghost", size = 
 
       // Chegada
       labelStyle(); doc.text(t("pdf_checkin"), col1, infoY);
-      valueStyle(); doc.text(proposal.data_chegada ? new Date(proposal.data_chegada + "T00:00:00").toLocaleDateString(safeLocaleDate(t)) : "—", col1, infoY + 5);
+      valueStyle(); doc.text(proposal.data_chegada ? new Date(proposal.data_chegada + "T00:00:00").toLocaleDateString(safeLocaleDate(t)) : "-", col1, infoY + 5);
 
       // Saída
       labelStyle(); doc.text(t("pdf_checkout"), col2, infoY);
-      valueStyle(); doc.text(proposal.data_saida ? new Date(proposal.data_saida + "T00:00:00").toLocaleDateString(safeLocaleDate(t)) : "—", col2, infoY + 5);
+      valueStyle(); doc.text(proposal.data_saida ? new Date(proposal.data_saida + "T00:00:00").toLocaleDateString(safeLocaleDate(t)) : "-", col2, infoY + 5);
 
       infoY += 18;
 
       // PAX
       labelStyle(); doc.text(t("pdf_guests"), col1, infoY);
-      valueStyle(); doc.text(proposal.num_pax > 0 ? `${proposal.num_pax}` : "—", col1, infoY + 5);
+      valueStyle(); doc.text(proposal.num_pax > 0 ? `${proposal.num_pax}` : "-", col1, infoY + 5);
 
       // Status
       const statusMap = {
@@ -121,7 +121,7 @@ export default function ProposalPdfButton({ proposal, variant = "ghost", size = 
         confirmado: t("pdf_status_confirmado"), concluido: t("pdf_status_concluido"), cancelado: t("pdf_status_cancelado"),
       };
       labelStyle(); doc.text(t("pdf_status"), col2, infoY);
-      valueStyle(); doc.text(statusMap[proposal.status] || proposal.status || "—", col2, infoY + 5);
+      valueStyle(); doc.text(statusMap[proposal.status] || proposal.status || "-", col2, infoY + 5);
 
       y += 62;
 

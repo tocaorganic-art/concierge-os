@@ -307,12 +307,12 @@ export default function Reports() {
       {/* KPIs */}
       <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-3 mb-6">
         {[
-          { label: t("reports_total_proposals"), value: totalProposals || "—" },
-          { label: t("reports_conversion_rate"), value: conversionRate !== null ? `${conversionRate}%` : "—" },
-          { label: t("reports_active_clients"), value: clients.length || "—" },
-          { label: t("reports_total_revenue"), value: totalRevenue > 0 ? formatBRL(totalRevenue) : "—" },
-          { label: "Despesas Totais", value: totalExpenses > 0 ? formatBRL(totalExpenses) : "—" },
-          { label: "Lucro Total", value: totalRevenue > 0 || totalExpenses > 0 ? formatBRL(totalProfit) : "—" },
+          { label: t("reports_total_proposals"), value: totalProposals || "-" },
+          { label: t("reports_conversion_rate"), value: conversionRate !== null ? `${conversionRate}%` : "-" },
+          { label: t("reports_active_clients"), value: clients.length || "-" },
+          { label: t("reports_total_revenue"), value: totalRevenue > 0 ? formatBRL(totalRevenue) : "-" },
+          { label: "Despesas Totais", value: totalExpenses > 0 ? formatBRL(totalExpenses) : "-" },
+          { label: "Lucro Total", value: totalRevenue > 0 || totalExpenses > 0 ? formatBRL(totalProfit) : "-" },
         ].map((kpi) => (
           <div key={kpi.label} className="bg-card border border-border rounded-xl p-4">
             <p className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground mb-1">{kpi.label}</p>

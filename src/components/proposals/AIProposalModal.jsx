@@ -136,7 +136,7 @@ export default function AIProposalModal({ open, onOpenChange, onGenerated }) {
 
           {/* Upload de referência */}
           <div>
-            <Label className="font-mono text-xs uppercase tracking-wider text-muted-foreground">Proposta de referência (PDF/DOCX) <span className="text-muted-foreground/50 normal-case font-sans text-[10px]">— opcional</span></Label>
+            <Label className="font-mono text-xs uppercase tracking-wider text-muted-foreground">Proposta de referência (PDF/DOCX) <span className="text-muted-foreground/50 normal-case font-sans text-[10px]">· opcional</span></Label>
             <div className="mt-1.5">
               {uploadName ? (
                 <div className="flex items-center gap-2 bg-secondary border border-border rounded-md px-3 py-2">

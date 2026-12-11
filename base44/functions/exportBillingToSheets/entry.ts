@@ -69,7 +69,7 @@ export default async function (req) {
       else if (b.data_vencimento && diaDe(b.data_vencimento) < diaDe(hoje.toISOString())) status = 'Atrasado';
       else status = 'Pendente';
       linhasFat.push([
-        b.client_nome || '—',
+        b.client_nome || '-',
         b.descricao || '',
         b.categoria || '',
         NATUREZA_LABEL[b.natureza] || b.natureza || '',
@@ -111,7 +111,7 @@ export default async function (req) {
     const createRes = await fetch('https://sheets.googleapis.com/v4/spreadsheets', {
       method: 'POST',
       headers,
-      body: JSON.stringify({ properties: { title: `Faturamento ${MESES[mes - 1]} ${ano} — Toca Concierge` } }),
+      body: JSON.stringify({ properties: { title: `Faturamento ${MESES[mes - 1]} ${ano}, Toca Concierge` } }),
     });
     if (!createRes.ok) {
       const detalhe = await createRes.text();

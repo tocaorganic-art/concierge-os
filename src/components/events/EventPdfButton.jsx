@@ -86,7 +86,7 @@ export default function EventPdfButton({ task, variant = "outline", size = "sm" 
       doc.setFont("helvetica", "normal");
       doc.setFontSize(10);
       doc.setTextColor(...gold);
-      const dataFmt = task.data ? new Date(`${task.data}T00:00:00`).toLocaleDateString("pt-BR") : "—";
+      const dataFmt = task.data ? new Date(`${task.data}T00:00:00`).toLocaleDateString("pt-BR") : "-";
       doc.text(`${dataFmt}${task.horario ? ` · ${task.horario}` : ""}${task.tipo ? ` · ${task.tipo}` : ""}`, 20, y);
       y += 6;
       if (task.client_nome) {
@@ -150,7 +150,7 @@ export default function EventPdfButton({ task, variant = "outline", size = "sm" 
           ensureSpace(10);
           doc.setTextColor(...dimmed);
           const quando = c.timestamp ? new Date(c.timestamp).toLocaleString("pt-BR") : "";
-          doc.text(`${c.autor_nome || "Equipe"} — ${quando}`, 22, y);
+          doc.text(`${c.autor_nome || "Equipe"}: ${quando}`, 22, y);
           y += 5;
           doc.setTextColor(...white);
           const lines = doc.splitTextToSize(c.texto || "", W - 44);

@@ -128,27 +128,27 @@ export default async function (req: Request) {
     });
 
     (propostas as any[]).forEach((p) => {
-      if (p.contrato_assinado_url) add('documentos/contratos-clientes', `contrato-assinado_${limpar(p.client_nome)}`, p.contrato_assinado_url, `Contrato assinado — ${p.client_nome}`);
+      if (p.contrato_assinado_url) add('documentos/contratos-clientes', `contrato-assinado_${limpar(p.client_nome)}`, p.contrato_assinado_url, `Contrato assinado: ${p.client_nome}`);
       (p.documentos_cliente || []).forEach((d: any) =>
-        add('documentos/documentos-cliente', limpar(d?.nome || 'documento'), d?.url, `Documento do cliente — ${d?.nome || ''}`)
+        add('documentos/documentos-cliente', limpar(d?.nome || 'documento'), d?.url, `Documento do cliente: ${d?.nome || ''}`)
       );
       (p.documentos_admin || []).forEach((d: any) =>
-        add('documentos/documentos-internos', limpar(d?.nome || 'documento'), d?.url, `Documento interno — ${d?.nome || ''}`)
+        add('documentos/documentos-internos', limpar(d?.nome || 'documento'), d?.url, `Documento interno: ${d?.nome || ''}`)
       );
     });
 
     (fornecedores as any[]).forEach((c: any) => {
-      if (c.documento_url) add('documentos/contratos-fornecedores', `contrato_${limpar(c.fornecedor_nome)}`, c.documento_url, `Contrato de fornecedor — ${c.fornecedor_nome}`);
+      if (c.documento_url) add('documentos/contratos-fornecedores', `contrato_${limpar(c.fornecedor_nome)}`, c.documento_url, `Contrato de fornecedor: ${c.fornecedor_nome}`);
     });
 
     (contas as any[]).forEach((c: any) => {
       if (c.comprovante_url)
-        add('comprovantes/contas-a-pagar', `${br(c.data_vencimento) || 'sem-data'}_${limpar(c.fornecedor_nome)}`, c.comprovante_url, `Conta a pagar — ${c.fornecedor_nome}`);
+        add('comprovantes/contas-a-pagar', `${br(c.data_vencimento) || 'sem-data'}_${limpar(c.fornecedor_nome)}`, c.comprovante_url, `Conta a pagar: ${c.fornecedor_nome}`);
     });
 
     (tasks as any[]).forEach((t: any) => {
       (t.fotos || []).forEach((f: any) =>
-        add('documentos/fotos-eventos', `${br(t.data) || 'sem-data'}_${limpar(t.titulo).slice(0, 30)}`, f?.url, `Foto de evento — ${t.titulo}`)
+        add('documentos/fotos-eventos', `${br(t.data) || 'sem-data'}_${limpar(t.titulo).slice(0, 30)}`, f?.url, `Foto de evento: ${t.titulo}`)
       );
     });
 
@@ -156,7 +156,7 @@ export default async function (req: Request) {
     const zip = new JSZip();
 
     const resumoLinhas: any[][] = [
-      ['RESUMO — Toca Concierge'],
+      ['RESUMO, Toca Concierge'],
       ['Gerado em', new Date().toLocaleString('pt-BR')],
       [''],
       ['DESPESAS'],

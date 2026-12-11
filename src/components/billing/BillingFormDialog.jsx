@@ -195,7 +195,7 @@ export default function BillingFormDialog({ open, onOpenChange, billing, clientM
           numero_parcela: i + 1,
           total_parcelas: n,
           data_vencimento: addMonths(data.data_vencimento, i),
-          descricao: data.descricao ? `${data.descricao} — Parcela ${i + 1}/${n}` : `Parcela ${i + 1}/${n}`,
+          descricao: data.descricao ? `${data.descricao}, Parcela ${i + 1}/${n}` : `Parcela ${i + 1}/${n}`,
         });
       });
       return Promise.all(criacoes);
@@ -583,7 +583,7 @@ export default function BillingFormDialog({ open, onOpenChange, billing, clientM
                   onClick={sugerirDivisao}
                   className="mt-1.5 w-full flex items-center justify-center gap-1.5 text-xs text-primary hover:text-primary/80 bg-primary/5 border border-primary/20 rounded-lg py-2 transition-colors"
                 >
-                  <Wand2 className="w-3.5 h-3.5" /> Dividir automaticamente — repasse de {formatBRL(custoPendente)} + minha margem
+                  <Wand2 className="w-3.5 h-3.5" /> Dividir automaticamente, repasse de {formatBRL(custoPendente)} + minha margem
                 </button>
               )}
               <p className="text-[11px] text-muted-foreground mt-1">

@@ -398,7 +398,7 @@ export default function Dashboard() {
           }
           trendLabel={
             receitaNaoClassificada > 0
-              ? <span className="inline-flex items-center gap-1 text-warning"><AlertTriangle className="w-3 h-3 flex-shrink-0" /> {formatBRL(receitaNaoClassificada)} recebido(s) este mês sem classificação de natureza — não contam aqui. Classifique em Faturamento.</span>
+              ? <span className="inline-flex items-center gap-1 text-warning"><AlertTriangle className="w-3 h-3 flex-shrink-0" /> {formatBRL(receitaNaoClassificada)} recebido(s) este mês sem classificação de natureza, não contam aqui. Classifique em Faturamento.</span>
               : `Honorário ${formatBRL(receitaMes.honorario)} · Intermediação ${formatBRL(receitaMes.intermediacao)} · Comissão ${formatBRL(receitaMes.comissao)}`
           }
         />
@@ -457,18 +457,18 @@ export default function Dashboard() {
           value={formatBRL(aPagarFornecedores)}
           icon={AlertCircle}
           tone="danger"
-          trendLabel="Custos vinculados a contratos de clientes (repasse) — não é margem própria"
+          trendLabel="Custos vinculados a contratos de clientes (repasse), não é margem própria"
         />
       </div>
       <div className="grid grid-cols-2 xl:grid-cols-4 gap-3 md:gap-4 mb-1">
         <KpiCard
           title={t("dash_conversion_rate")}
-          value={conversao === null ? "—" : `${conversao}%`}
+          value={conversao === null ? "-" : `${conversao}%`}
           icon={TrendingUp}
         />
         <KpiCard
           title="Índice de Recebimento"
-          value={indice === null ? "—" : `${indice}%`}
+          value={indice === null ? "-" : `${indice}%`}
           icon={Percent}
         />
         <KpiCard

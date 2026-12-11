@@ -9,7 +9,7 @@ const BANNER_URL =
 
 const CATEGORIAS = ["Experiência", "Reservar", "Exclusivo", "Ajuda"];
 
-export default function DashboardBannerHeader({ data, bannerUrl = BANNER_URL, bannerVideoUrl, alt = "Toca Experience — Seu próximo destino começa aqui", categorias = CATEGORIAS, showInfo = true }) {
+export default function DashboardBannerHeader({ data, bannerUrl = BANNER_URL, bannerVideoUrl, alt = "Toca Experience: seu próximo destino começa aqui", categorias = CATEGORIAS, showInfo = true }) {
   // prefers-reduced-motion: o vídeo de capa fica parado no 1º frame.
   const reducedMotion = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   return (

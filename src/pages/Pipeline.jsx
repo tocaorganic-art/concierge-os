@@ -130,7 +130,7 @@ export default function Pipeline() {
       <DashboardBannerHeader
         data={new Date().toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" })}
         bannerVideoUrl="https://media.base44.com/videos/public/6a1f06cb2529a2c8784acc2c/059002cd8_gemini_generated_video_e6f924d9.mp4"
-        alt="Trancoso Resolve — Quem resolve, pertinho de você"
+        alt="Trancoso Resolve, Quem resolve, pertinho de você"
         categorias={[]}
         showInfo={false}
       />

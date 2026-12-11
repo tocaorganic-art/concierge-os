@@ -1,7 +1,7 @@
 <!doctype html>
 <!--
-  REGRA DE ESTILO — TOCA CONCIERGE
-  Nunca usar traço (— ou –) em textos visíveis.
+  REGRA DE ESTILO, TOCA CONCIERGE
+  Nunca usar traço (- ou –) em textos visíveis.
   Substituir por: vírgula, ponto, dois-pontos, ou reescrever a frase.
   Motivo: traços são marca de texto gerado por IA.
 -->
@@ -399,7 +399,7 @@ html.dark .icon-moon { display: block; }
 }
 /* Antes: justify-content:flex-end + overflow:hidden. .home-hero-top
    (flex:none) sozinho ja consome quase toda a altura disponivel em
-   telas mais baixas (ate em notebook 1440x900) — sobrava pouco ou nada
+   telas mais baixas (ate em notebook 1440x900), sobrava pouco ou nada
    pro .globe-orbit-section (flex:1;min-height:0), que ficava espremido
    e o ultimo bullet do bloco "Para quem" saia cortado rente ao
    footer-nav (parecia o footer "comendo" a letra). Agora a secao rola
@@ -662,7 +662,7 @@ html.dark .icon-moon { display: block; }
 
 /* ═══════════════════════════════════════════════════════════
    NOSSAS EXPERIÊNCIAS (inclui o antigo conteúdo da página Galeria,
-   mesclada aqui a pedido do Tony — ver #pg-servicos .page-inner,
+   mesclada aqui a pedido do Tony, ver #pg-servicos .page-inner,
    que já tem overflow-y:auto inline pra rolar o Guia de Destinos
    com 154 cards sem cortar nada).
 ═══════════════════════════════════════════════════════════ */
@@ -674,7 +674,7 @@ html.dark .icon-moon { display: block; }
   flex: none;
 }
 /* ═══════════════════════════════════════════════════════════
-   GUIA DE DESTINOS (Galeria) — estabelecimentos reais por cidade
+   GUIA DE DESTINOS (Galeria), estabelecimentos reais por cidade
 ═══════════════════════════════════════════════════════════ */
 .dest-guide { margin-top: 32px; }
 .dest-guide-header { margin-bottom: 16px; }
@@ -1164,7 +1164,7 @@ html.dark .dest-card .dest-map { color: #f5efe5; border-top-color: rgba(245,239,
    ja consome quase toda altura disponivel em telas mais baixas. A faixa
    colapsava a poucos pixels (ou a zero no celular) e o texto saia
    cortado. Com flex:none ela assume a altura natural do conteudo, e
-   quem rola — se precisar — e o .hero-full inteiro (ver regra da
+   quem rola, se precisar, e o .hero-full inteiro (ver regra da
    classe), com o footer-nav sticky no rodape. */
 
 /* Blocos orbitais */
@@ -1964,7 +1964,7 @@ html.dark .publico-card-icon { background: rgba(245,239,229,.08); }
   .header-actions .theme-btn[aria-label="Acessar o painel"] { display: none; }
   .mobile-toggle { display: flex; }
   /* O seletor de idioma (PT/ES/EN) ficava display:none no mobile e nao
-     existia em nenhum outro lugar (nem no drawer) — cliente no celular
+     existia em nenhum outro lugar (nem no drawer), cliente no celular
      nao tinha como trocar de idioma na home. Mantemos .lang visivel, ao
      lado do theme-btn (modo escuro), e tiramos o "Reservar" do header
      mobile para abrir espaco: a acao de reservar continua acessivel pelo
@@ -2050,7 +2050,7 @@ html.dark .btn-cta { background: var(--ink); color: var(--sand-100); }
 html.dark .btn-cta:hover { background: var(--sea); }
 html.dark .drawer-panel { background: var(--sand-200); }
 /* ═══════════════════════════════════════════════════════════
-   MOBILE — nada pode ser cortado
+   MOBILE, nada pode ser cortado
    .page-inner é overflow:hidden por padrão (baralho de telas),
    mas no celular o conteúdo de várias páginas é mais alto que a
    tela (Proposta, Serviços, Reserva e, em aparelhos mais baixos,
@@ -2103,7 +2103,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
      conhecidos de renderização no Safari/iOS (a barra de navegação
      sobrepõe o conteúdo). .page (ancestral direto) já tem `transform`
      em .page.active, o que o torna o "containing block" de um filho
-     position:fixed — então o fixed aqui fica preso aos limites da
+     position:fixed, então o fixed aqui fica preso aos limites da
      própria página, não da viewport real do navegador. */
   .footer-nav {
     position: fixed;
@@ -2191,16 +2191,16 @@ html.dark .drawer-panel { background: var(--sand-200); }
           <img src="images/29346150.jpg" alt="Drinks autorais em bar de praia com vista para o mar" loading="lazy" decoding="async"/>
           <img src="images/39232643.jpg" alt="Veleiro navegando ao entardecer em roteiro exclusivo" loading="lazy" decoding="async"/>
           <img src="images/9713537.jpg" alt="Surfista em praia do Rio de Janeiro" loading="lazy" decoding="async"/>
-          <img src="images/2852124.jpg" alt="Vista aerea de embarcacao de luxo no oceano" loading="lazy" decoding="async"/>
-          <img src="images/3049429.jpg" alt="Por do sol em praia brasileira com siluetas" loading="lazy" decoding="async"/>
+          <img src="images/2852124.jpg" alt="Vista aérea de embarcação de luxo no oceano" loading="lazy" decoding="async"/>
+          <img src="images/3049429.jpg" alt="Pôr do sol em praia brasileira com silhuetas" loading="lazy" decoding="async"/>
           <img src="images/898215.jpg" alt="Festa privativa ao entardecer na praia" loading="lazy" decoding="async"/>
           <img src="images/34790496.jpg" alt="Piscina de borda infinita em villa de luxo ao entardecer" loading="eager" decoding="async" fetchpriority="high"/>
           <img src="images/2403391.jpg" alt="Chef particular finalizando um prato de alta gastronomia" loading="eager" decoding="async" fetchpriority="high"/>
           <img src="images/29346150.jpg" alt="Drinks autorais em bar de praia com vista para o mar" loading="lazy" decoding="async"/>
           <img src="images/39232643.jpg" alt="Veleiro navegando ao entardecer em roteiro exclusivo" loading="lazy" decoding="async"/>
           <img src="images/9713537.jpg" alt="Surfista em praia do Rio de Janeiro" loading="lazy" decoding="async"/>
-          <img src="images/2852124.jpg" alt="Vista aerea de embarcacao de luxo no oceano" loading="lazy" decoding="async"/>
-          <img src="images/3049429.jpg" alt="Por do sol em praia brasileira com siluetas" loading="lazy" decoding="async"/>
+          <img src="images/2852124.jpg" alt="Vista aérea de embarcação de luxo no oceano" loading="lazy" decoding="async"/>
+          <img src="images/3049429.jpg" alt="Pôr do sol em praia brasileira com silhuetas" loading="lazy" decoding="async"/>
           <img src="images/898215.jpg" alt="Festa privativa ao entardecer na praia" loading="lazy" decoding="async"/>
         </div>
         </div>
@@ -2271,7 +2271,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
 
         <!-- Footer nav: fundo mais solido que o padrao (era .06 de opacidade) +
              blur, porque agora e sticky e fica por cima do conteudo rolando
-             por baixo (ver .hero-full) — com 6% de opacidade o texto rolando
+             por baixo (ver .hero-full), com 6% de opacidade o texto rolando
              atras ficava visivel atraves do footer. -->
         <div class="footer-nav" style="background:rgba(10,8,6,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top-color:rgba(245,239,229,.12);">
           <button class="nav-btn" disabled style="opacity:.2;background:rgba(245,239,229,.06);border-color:rgba(245,239,229,.15);color:rgba(245,239,229,.5);" data-i18n="x.30">← Anterior</button>
@@ -2303,7 +2303,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
           <img class="curadoria-hero-image" src="images/2852124.jpg" alt="Vista aérea de embarcação de luxo navegando ao entardecer, simbolizando as jornadas sob medida da Toca Concierge" loading="lazy" decoding="async"/>
 
           <!-- EXPERIENCE CARDS GRID: cada card e clicavel e leva pra secao
-               correspondente (Galeria filtrada, ou Nossas Experiencias) —
+               correspondente (Galeria filtrada, ou Nossas Experiencias) -
                paginas que "se comunicam" em vez de cards so decorativos. -->
           <div class="curadoria-cards-grid">
 
@@ -2350,7 +2350,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
           <div class="curadoria-header" style="margin-top:48px;">
             <span class="curadoria-label" data-i18n="x.319">Explore por categoria</span>
             <h2 class="curadoria-title" style="font-size:clamp(24px,2.8vw,36px);" data-i18n="x.320">Da mesa ao heliponto, curadoria para cada momento.</h2>
-            <p class="curadoria-description" data-i18n="x.321">Da primeira reserva ao pouso do seu jato particular — explore por categoria e veja como cuidamos de cada detalhe, cidade por cidade.</p>
+            <p class="curadoria-description" data-i18n="x.321">Da primeira reserva ao pouso do seu jato particular, explore por categoria e veja como cuidamos de cada detalhe, cidade por cidade.</p>
           </div>
 
           <div class="category-explore-grid">
@@ -2369,7 +2369,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <article class="category-card" onclick="curCardLaunch(this, () => exploreCategory('aventura'))" onkeydown="if(event.key==='Enter')this.click()" role="button" tabindex="0">
               <span class="category-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 19 9 8l3.5 5L15 9l7 10H2z"/></svg></span>
               <h4 data-i18n="x.326">Aventuras</h4>
-              <p data-i18n="x.327">Parapente, helicóptero, mergulho e trilha — adrenalina sob medida.</p>
+              <p data-i18n="x.327">Parapente, helicóptero, mergulho e trilha, adrenalina sob medida.</p>
               <span class="cat-cta" data-i18n="x.336">Explorar</span>
             </article>
             <article class="category-card" onclick="curCardLaunch(this, () => exploreCategory('bar'))" onkeydown="if(event.key==='Enter')this.click()" role="button" tabindex="0">
@@ -2483,14 +2483,14 @@ html.dark .drawer-panel { background: var(--sand-200); }
       (Casa Del Lago, Casa del Joa) e "Ver tour em video e galeria completa"
       (Casa Praia dos Amores) foram REMOVIDOS. Os dois primeiros apontavam
       para files.manuscdn.com, que serve essas paginas com o header HTTP
-      Content-Disposition: attachment — por isso o clique forcava download
+      Content-Disposition: attachment, por isso o clique forcava download
       em vez de abrir a pagina (confirmado via curl -I). Alem disso, as 3
       paginas linkadas nao eram "videos": eram propostas comerciais reais
       com valores (R$ 36.500, R$ 9.000/noite, R$ 68.000, R$ 88.000 etc.),
       o que contradiz a politica deste site de nunca exibir preco publico
       (sempre "Sob consulta"). Republicar esse conteudo no site institucional
       teria exposto preco real de propostas de clientes especificos. Nao ha,
-      no repositorio, fotos ou videos reais por imovel para usar no lugar —
+      no repositorio, fotos ou videos reais por imovel para usar no lugar -
       apenas as imagens de estoque genericas em public/institucional/images/.
       Se Tony fornecer fotos/videos reais de cada casa (sem precos), cadastrar
       aqui como <img>/<video> locais, nunca como link para proposta comercial.
@@ -2724,7 +2724,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
           <div class="dest-guide-header">
             <span class="h-eyebrow" style="color:var(--sunset);" data-i18n="x.313">Guia de destinos</span>
             <h3 style="font-family:var(--serif);font-weight:500;font-size:22px;margin-top:6px;" data-i18n="x.314">Da nossa casa a onde você estiver.</h3>
-            <p class="lede" style="margin-top:6px;max-width:640px;" data-i18n="x.315">Seleção real de estabelecimentos por cidade, feita pela nossa curadoria — sem preço fixo e sem clichê, porque cada experiência é sob consulta e sob medida.</p>
+            <p class="lede" style="margin-top:6px;max-width:640px;" data-i18n="x.315">Seleção real de estabelecimentos por cidade, feita pela nossa curadoria, sem preço fixo e sem clichê, porque cada experiência é sob consulta e sob medida.</p>
           </div>
           <div class="city-filters" role="group" aria-label="Cidades">
             <button class="city-filter-btn" data-city="all" aria-pressed="true" data-i18n="x.312">Todas as cidades</button>
@@ -2754,28 +2754,28 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.310">Restaurantes</span>
             <h4>D.O.M.</h4>
             <div class="dest-addr">São Paulo · Rua Barão de Capanema, 549, Jardins, São Paulo</div>
-            <p>Cozinha de autor do chef Alex Atala com ingredientes amazônicos — 2 estrelas Michelin.</p>
+            <p>Cozinha de autor do chef Alex Atala com ingredientes amazônicos, 2 estrelas Michelin.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=D.O.M.%2C%20Rua%20Bar%C3%A3o%20de%20Capanema%2C%20549%2C%20Jardins%2C%20S%C3%A3o%20Paulo" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="sp" data-cat="restaurante">
             <span class="dest-cat-tag" data-i18n="x.310">Restaurantes</span>
             <h4>Evvai</h4>
             <div class="dest-addr">São Paulo · Jardins, São Paulo</div>
-            <p>Funde tradições italiana e brasileira — 2 estrelas Michelin 2025.</p>
+            <p>Funde tradições italiana e brasileira, 2 estrelas Michelin 2025.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Evvai%2C%20Jardins%2C%20S%C3%A3o%20Paulo" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="sp" data-cat="praia">
             <span class="dest-cat-tag" data-i18n="x.53">Praias</span>
             <h4>Praia da Enseada (Guarujá)</h4>
             <div class="dest-addr">São Paulo · Praia da Enseada, Guarujá, SP</div>
-            <p>Litoral de apoio a ~90km da capital — o roteiro de praia mais citado entre os paulistanos.</p>
+            <p>Litoral de apoio a ~90km da capital, o roteiro de praia mais citado entre os paulistanos.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Praia%20da%20Enseada%20%28Guaruj%C3%A1%29%2C%20Praia%20da%20Enseada%2C%20Guaruj%C3%A1%2C%20SP" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="sp" data-cat="praia">
             <span class="dest-cat-tag" data-i18n="x.53">Praias</span>
             <h4>Maresias</h4>
             <div class="dest-addr">São Paulo · Maresias, São Sebastião, SP</div>
-            <p>Litoral norte de SP, muito frequentada por paulistanos na alta temporada — litoral de apoio.</p>
+            <p>Litoral norte de SP, muito frequentada por paulistanos na alta temporada, litoral de apoio.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Maresias%2C%20Maresias%2C%20S%C3%A3o%20Sebasti%C3%A3o%2C%20SP" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="sp" data-cat="aventura">
@@ -2789,7 +2789,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.311">Aventuras</span>
             <h4>Parapente duplo em Santos/São Vicente</h4>
             <div class="dest-addr">São Paulo · São Vicente, litoral de São Paulo</div>
-            <p>Decolagem a 182m com instrutor, não exige experiência prévia — litoral a ~1h da capital.</p>
+            <p>Decolagem a 182m com instrutor, não exige experiência prévia, litoral a ~1h da capital.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Parapente%20duplo%20em%20Santos/S%C3%A3o%20Vicente%2C%20S%C3%A3o%20Vicente%2C%20litoral%20de%20S%C3%A3o%20Paulo" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="sp" data-cat="bar">
@@ -2803,21 +2803,21 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.52">Bares</span>
             <h4>Exímia Bar</h4>
             <div class="dest-addr">São Paulo · Itaim Bibi, São Paulo</div>
-            <p>Drinks autorais de alto padrão — 61º no 50 Best Bars 2025.</p>
+            <p>Drinks autorais de alto padrão, 61º no 50 Best Bars 2025.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Ex%C3%ADmia%20Bar%2C%20Itaim%20Bibi%2C%20S%C3%A3o%20Paulo" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="sp" data-cat="beachclub">
             <span class="dest-cat-tag" data-i18n="x.51">Beach Clubs</span>
             <h4>Skye (Hotel Unique)</h4>
             <div class="dest-addr">São Paulo · Hotel Unique, Jardim Paulista, São Paulo</div>
-            <p>Rooftop com piscina vermelha icônica e vista 360º do skyline — equivalente urbano a beach club.</p>
+            <p>Rooftop com piscina vermelha icônica e vista 360º do skyline, equivalente urbano a beach club.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Skye%20%28Hotel%20Unique%29%2C%20Hotel%20Unique%2C%20Jardim%20Paulista%2C%20S%C3%A3o%20Paulo" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="sp" data-cat="beachclub">
             <span class="dest-cat-tag" data-i18n="x.51">Beach Clubs</span>
             <h4>Seen (Hotel Tivoli Mofarrej)</h4>
             <div class="dest-addr">São Paulo · Alameda Santos, Jardins, São Paulo</div>
-            <p>Rooftop de coquetelaria no 23º andar, vista dos Jardins e da Paulista — equivalente urbano.</p>
+            <p>Rooftop de coquetelaria no 23º andar, vista dos Jardins e da Paulista, equivalente urbano.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Seen%20%28Hotel%20Tivoli%20Mofarrej%29%2C%20Alameda%20Santos%2C%20Jardins%2C%20S%C3%A3o%20Paulo" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="sp" data-cat="balada">
@@ -2852,7 +2852,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.53">Praias</span>
             <h4>Praia de Ipanema</h4>
             <div class="dest-addr">Rio de Janeiro · Praia de Ipanema, Rio de Janeiro</div>
-            <p>Uma das praias mais icônicas do mundo — 23ª no Travellers&#x27; Choice 2026 (única brasileira).</p>
+            <p>Uma das praias mais icônicas do mundo, 23ª no Travellers&#x27; Choice 2026 (única brasileira).</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Praia%20de%20Ipanema%2C%20Praia%20de%20Ipanema%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="rio" data-cat="praia">
@@ -2887,28 +2887,28 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.52">Bares</span>
             <h4>¡Venga!</h4>
             <div class="dest-addr">Rio de Janeiro · Rua Garcia d&#x27;Ávila, 147, loja B, Ipanema, Rio de Janeiro</div>
-            <p>Tapas espanholas com paella à vista — eleito Melhor Bar de Tapas pela Veja Rio.</p>
+            <p>Tapas espanholas com paella à vista, eleito Melhor Bar de Tapas pela Veja Rio.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=%C2%A1Venga%21%2C%20Rua%20Garcia%20d%27%C3%81vila%2C%20147%2C%20loja%20B%2C%20Ipanema%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="rio" data-cat="beachclub">
             <span class="dest-cat-tag" data-i18n="x.51">Beach Clubs</span>
             <h4>Fasano Rio</h4>
             <div class="dest-addr">Rio de Janeiro · Av. Vieira Souto, 80, Ipanema, Rio de Janeiro</div>
-            <p>Piscina infinita de mármore no rooftop, projeto Philippe Starck — equivalente urbano.</p>
+            <p>Piscina infinita de mármore no rooftop, projeto Philippe Starck, equivalente urbano.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Fasano%20Rio%2C%20Av.%20Vieira%20Souto%2C%2080%2C%20Ipanema%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="rio" data-cat="beachclub">
             <span class="dest-cat-tag" data-i18n="x.51">Beach Clubs</span>
             <h4>Praia Ipanema Hotel (Espaço 7Zero6)</h4>
             <div class="dest-addr">Rio de Janeiro · Av. Vieira Souto, Ipanema, Rio de Janeiro</div>
-            <p>Rooftop com piscina aquecida e vista para o mar — equivalente urbano.</p>
+            <p>Rooftop com piscina aquecida e vista para o mar, equivalente urbano.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Praia%20Ipanema%20Hotel%20%28Espa%C3%A7o%207Zero6%29%2C%20Av.%20Vieira%20Souto%2C%20Ipanema%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="rio" data-cat="restaurante">
             <span class="dest-cat-tag" data-i18n="x.310">Restaurantes</span>
             <h4>San Omakase</h4>
             <div class="dest-addr">Rio de Janeiro · Rua Conde de Bernadotte, 26, loja 103, Leblon, Rio de Janeiro</div>
-            <p>Omakase japonês do chef André Kawai — 1ª estrela Michelin do Rio em restaurante japonês.</p>
+            <p>Omakase japonês do chef André Kawai, 1ª estrela Michelin do Rio em restaurante japonês.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=San%20Omakase%2C%20Rua%20Conde%20de%20Bernadotte%2C%2026%2C%20loja%20103%2C%20Leblon%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="rio" data-cat="restaurante">
@@ -2950,14 +2950,14 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.51">Beach Clubs</span>
             <h4>Janeiro Hotel</h4>
             <div class="dest-addr">Rio de Janeiro · Av. Delfim Moreira, Leblon, Rio de Janeiro</div>
-            <p>Rooftop boutique de 53 quartos, piscina e lounge com vista para o Atlântico — equivalente urbano.</p>
+            <p>Rooftop boutique de 53 quartos, piscina e lounge com vista para o Atlântico, equivalente urbano.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Janeiro%20Hotel%2C%20Av.%20Delfim%20Moreira%2C%20Leblon%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="rio" data-cat="beachclub">
             <span class="dest-cat-tag" data-i18n="x.51">Beach Clubs</span>
             <h4>Marina Palace Rio Leblon</h4>
             <div class="dest-addr">Rio de Janeiro · Av. Delfim Moreira, Leblon, Rio de Janeiro</div>
-            <p>Rooftop em frente à praia, piscina e bar — equivalente urbano.</p>
+            <p>Rooftop em frente à praia, piscina e bar, equivalente urbano.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Marina%20Palace%20Rio%20Leblon%2C%20Av.%20Delfim%20Moreira%2C%20Leblon%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="rio" data-cat="restaurante">
@@ -2978,7 +2978,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.53">Praias</span>
             <h4>Praia do Leblon</h4>
             <div class="dest-addr">Rio de Janeiro · Praia do Leblon, Rio de Janeiro</div>
-            <p>Praia de apoio mais próxima da Gávea, limpa e segura — a Gávea não tem praia própria.</p>
+            <p>Praia de apoio mais próxima da Gávea, limpa e segura, a Gávea não tem praia própria.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Praia%20do%20Leblon%2C%20Praia%20do%20Leblon%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="rio" data-cat="praia">
@@ -2990,7 +2990,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
           </article>
           <article class="dest-card" data-city="rio" data-cat="aventura">
             <span class="dest-cat-tag" data-i18n="x.311">Aventuras</span>
-            <h4>Voo duplo de parapente/asa-delta — Rampa da Pedra Bonita</h4>
+            <h4>Voo duplo de parapente/asa-delta, Rampa da Pedra Bonita</h4>
             <div class="dest-addr">Rio de Janeiro · Estrada das Canoas, São Conrado, Rio de Janeiro</div>
             <p>A rampa de voo livre mais famosa do Rio, decolagem a ~520m.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Voo%20duplo%20de%20parapente/asa-delta%20%E2%80%94%20Rampa%20da%20Pedra%20Bonita%2C%20Estrada%20das%20Canoas%2C%20S%C3%A3o%20Conrado%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
@@ -3020,7 +3020,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.54">Baladas</span>
             <h4>00 (Zero Zero)</h4>
             <div class="dest-addr">Rio de Janeiro · Av. Padre Leonel Franca, ao lado do Planetário, Gávea, Rio de Janeiro</div>
-            <p>Bar, restaurante e boate — fixture histórico da vida noturna carioca.</p>
+            <p>Bar, restaurante e boate, fixture histórico da vida noturna carioca.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=00%20%28Zero%20Zero%29%2C%20Av.%20Padre%20Leonel%20Franca%2C%20ao%20lado%20do%20Planet%C3%A1rio%2C%20G%C3%A1vea%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="rio" data-cat="restaurante">
@@ -3237,7 +3237,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.310">Restaurantes</span>
             <h4>Donna Jurerê Internacional</h4>
             <div class="dest-addr">Florianópolis · Jurerê Internacional, Florianópolis, SC</div>
-            <p>Nota 4,7/5 (~4.270 avaliações) — coquetelaria, gastronomia e DJs à beira-mar.</p>
+            <p>Nota 4,7/5 (~4.270 avaliações), coquetelaria, gastronomia e DJs à beira-mar.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Donna%20Jurer%C3%AA%20Internacional%2C%20Jurer%C3%AA%20Internacional%2C%20Florian%C3%B3polis%2C%20SC" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="floripa" data-cat="restaurante">
@@ -3307,21 +3307,21 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.53">Praias</span>
             <h4>Praia de Tramandaí</h4>
             <div class="dest-addr">Porto Alegre · Tramandaí, litoral norte, RS</div>
-            <p>Praia de mar mais próxima da capital — litoral de apoio, Porto Alegre não tem praia própria.</p>
+            <p>Praia de mar mais próxima da capital, litoral de apoio, Porto Alegre não tem praia própria.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Praia%20de%20Tramanda%C3%AD%2C%20Tramanda%C3%AD%2C%20litoral%20norte%2C%20RS" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="poa" data-cat="praia">
             <span class="dest-cat-tag" data-i18n="x.53">Praias</span>
             <h4>Praia de Capão da Canoa</h4>
             <div class="dest-addr">Porto Alegre · Capão da Canoa, litoral norte, RS</div>
-            <p>Melhor infraestrutura do litoral gaúcho — litoral de apoio.</p>
+            <p>Melhor infraestrutura do litoral gaúcho, litoral de apoio.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Praia%20de%20Cap%C3%A3o%20da%20Canoa%2C%20Cap%C3%A3o%20da%20Canoa%2C%20litoral%20norte%2C%20RS" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="poa" data-cat="aventura">
             <span class="dest-cat-tag" data-i18n="x.311">Aventuras</span>
             <h4>Voo panorâmico de helicóptero sobre Porto Alegre</h4>
             <div class="dest-addr">Porto Alegre · Porto Alegre, RS</div>
-            <p>Sobrevoo da capital e do Lago Guaíba — sob consulta/sazonal.</p>
+            <p>Sobrevoo da capital e do Lago Guaíba, sob consulta/sazonal.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Voo%20panor%C3%A2mico%20de%20helic%C3%B3ptero%20sobre%20Porto%20Alegre%2C%20Porto%20Alegre%2C%20RS" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="poa" data-cat="aventura">
@@ -3349,7 +3349,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.51">Beach Clubs</span>
             <h4>Tetto (Cais Rooftop)</h4>
             <div class="dest-addr">Porto Alegre · Centro Histórico, à beira do Guaíba, Porto Alegre, RS</div>
-            <p>Rooftop inaugurado em 2025 com vista para o Guaíba — equivalente urbano.</p>
+            <p>Rooftop inaugurado em 2025 com vista para o Guaíba, equivalente urbano.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Tetto%20%28Cais%20Rooftop%29%2C%20Centro%20Hist%C3%B3rico%2C%20%C3%A0%20beira%20do%20Gua%C3%ADba%2C%20Porto%20Alegre%2C%20RS" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="poa" data-cat="balada">
@@ -3363,28 +3363,28 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.310">Restaurantes</span>
             <h4>Glouton</h4>
             <div class="dest-addr">Belo Horizonte · Rua Bárbara Heliodora, 59, Lourdes, Belo Horizonte, MG</div>
-            <p>Cozinha contemporânea do chef Leo Paixão — 50 Best Discovery.</p>
+            <p>Cozinha contemporânea do chef Leo Paixão, 50 Best Discovery.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Glouton%2C%20Rua%20B%C3%A1rbara%20Heliodora%2C%2059%2C%20Lourdes%2C%20Belo%20Horizonte%2C%20MG" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="bh" data-cat="restaurante">
             <span class="dest-cat-tag" data-i18n="x.310">Restaurantes</span>
             <h4>Birosca S2</h4>
             <div class="dest-addr">Belo Horizonte · Rua Silvianópolis, 483, Santa Tereza, Belo Horizonte, MG</div>
-            <p>Cozinha autoral 100% feminina da chef Bruna Martins — 50 Best Discovery.</p>
+            <p>Cozinha autoral 100% feminina da chef Bruna Martins, 50 Best Discovery.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Birosca%20S2%2C%20Rua%20Silvian%C3%B3polis%2C%20483%2C%20Santa%20Tereza%2C%20Belo%20Horizonte%2C%20MG" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="bh" data-cat="praia">
             <span class="dest-cat-tag" data-i18n="x.53">Praias</span>
             <h4>Lagoa da Pampulha</h4>
             <div class="dest-addr">Belo Horizonte · Pampulha, Belo Horizonte, MG</div>
-            <p>Espelho d&#x27;água símbolo da cidade (patrimônio UNESCO) — lazer na orla, não é praia de mar.</p>
+            <p>Espelho d&#x27;água símbolo da cidade (patrimônio UNESCO), lazer na orla, não é praia de mar.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Lagoa%20da%20Pampulha%2C%20Pampulha%2C%20Belo%20Horizonte%2C%20MG" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="bh" data-cat="praia">
             <span class="dest-cat-tag" data-i18n="x.53">Praias</span>
             <h4>Lagoa dos Ingleses (Nova Lima)</h4>
             <div class="dest-addr">Belo Horizonte · Nova Lima, região metropolitana de Belo Horizonte, MG</div>
-            <p>Referência regional para stand up paddle, vela e caiaque — espelho d&#x27;água, não balneável.</p>
+            <p>Referência regional para stand up paddle, vela e caiaque, espelho d&#x27;água, não balneável.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Lagoa%20dos%20Ingleses%20%28Nova%20Lima%29%2C%20Nova%20Lima%2C%20regi%C3%A3o%20metropolitana%20de%20Belo%20Horizonte%2C%20MG" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="bh" data-cat="aventura">
@@ -3412,14 +3412,14 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.52">Bares</span>
             <h4>Mercadinho Bicalho (Bar do Nivaldo)</h4>
             <div class="dest-addr">Belo Horizonte · Rua Mármore, 556, Santa Tereza, Belo Horizonte, MG</div>
-            <p>Famoso pela almôndega — 39º no ranking Exame Casual &quot;100 Melhores Bares do Brasil&quot; 2025.</p>
+            <p>Famoso pela almôndega, 39º no ranking Exame Casual &quot;100 Melhores Bares do Brasil&quot; 2025.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Mercadinho%20Bicalho%20%28Bar%20do%20Nivaldo%29%2C%20Rua%20M%C3%A1rmore%2C%20556%2C%20Santa%20Tereza%2C%20Belo%20Horizonte%2C%20MG" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="bh" data-cat="beachclub">
             <span class="dest-cat-tag" data-i18n="x.51">Beach Clubs</span>
             <h4>Mira! BH</h4>
             <div class="dest-addr">Belo Horizonte · Edifício Dona Júlia Nunes, Belo Horizonte, MG</div>
-            <p>Rooftop com música eletrônica, arte digital e gastronomia — equivalente urbano.</p>
+            <p>Rooftop com música eletrônica, arte digital e gastronomia, equivalente urbano.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Mira%21%20BH%2C%20Edif%C3%ADcio%20Dona%20J%C3%BAlia%20Nunes%2C%20Belo%20Horizonte%2C%20MG" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="bh" data-cat="balada">
@@ -3440,7 +3440,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.310">Restaurantes</span>
             <h4>Munganga Bistrô</h4>
             <div class="dest-addr">Porto de Galinhas · Praia central, Porto de Galinhas, Ipojuca, PE</div>
-            <p>Entre a rua e a areia — peixe Porto de Galinhas e camarão ao leite de coco com curry.</p>
+            <p>Entre a rua e a areia, peixe Porto de Galinhas e camarão ao leite de coco com curry.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Munganga%20Bistr%C3%B4%2C%20Praia%20central%2C%20Porto%20de%20Galinhas%2C%20Ipojuca%2C%20PE" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="pdg" data-cat="praia">
@@ -3503,7 +3503,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.310">Restaurantes</span>
             <h4>Silvana &amp; Cia</h4>
             <div class="dest-addr">Trancoso · Quadrado de Trancoso, Porto Seguro, BA</div>
-            <p>Referência de comida baiana em Trancoso há décadas — moqueca e peixe na folha de bananeira.</p>
+            <p>Referência de comida baiana em Trancoso há décadas, moqueca e peixe na folha de bananeira.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Silvana%20%26%20Cia%2C%20Quadrado%20de%20Trancoso%2C%20Porto%20Seguro%2C%20BA" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="trancoso" data-cat="restaurante">
@@ -3545,7 +3545,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.51">Beach Clubs</span>
             <h4>UXUA Praia Bar</h4>
             <div class="dest-addr">Trancoso · Hotel UXUA Casa Hotel &amp; Spa, Quadrado de Trancoso, BA</div>
-            <p>Construído com barcos de pesca abandonados — hotel único brasileiro na Gold List 2026 da Condé Nast.</p>
+            <p>Construído com barcos de pesca abandonados, hotel único brasileiro na Gold List 2026 da Condé Nast.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=UXUA%20Praia%20Bar%2C%20Hotel%20UXUA%20Casa%20Hotel%20%26%20Spa%2C%20Quadrado%20de%20Trancoso%2C%20BA" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="trancoso" data-cat="beachclub">
@@ -3573,14 +3573,14 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.310">Restaurantes</span>
             <h4>Origem</h4>
             <div class="dest-addr">Bahia (Salvador) · Pituba, Salvador, BA</div>
-            <p>Eleito melhor restaurante do Brasil em 2025 — cozinha baiana autoral em menu degustação.</p>
+            <p>Eleito melhor restaurante do Brasil em 2025, cozinha baiana autoral em menu degustação.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Origem%2C%20Pituba%2C%20Salvador%2C%20BA" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="salvador" data-cat="restaurante">
             <span class="dest-cat-tag" data-i18n="x.310">Restaurantes</span>
             <h4>Manga</h4>
             <div class="dest-addr">Bahia (Salvador) · Rua Professora Almerinda Dultra, 40, Rio Vermelho, Salvador, BA</div>
-            <p>Cozinha autoral com influências alemãs e baianas — 9º no ranking Exame 2025.</p>
+            <p>Cozinha autoral com influências alemãs e baianas, 9º no ranking Exame 2025.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Manga%2C%20Rua%20Professora%20Almerinda%20Dultra%2C%2040%2C%20Rio%20Vermelho%2C%20Salvador%2C%20BA" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="salvador" data-cat="praia">
@@ -3622,7 +3622,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.52">Bares</span>
             <h4>Purgatório</h4>
             <div class="dest-addr">Bahia (Salvador) · Rio Vermelho, Salvador, BA</div>
-            <p>Speakeasy premiado mundialmente — único representante do Norte/Nordeste no &quot;Top 500 Bars&quot; 2025.</p>
+            <p>Speakeasy premiado mundialmente, único representante do Norte/Nordeste no &quot;Top 500 Bars&quot; 2025.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Purgat%C3%B3rio%2C%20Rio%20Vermelho%2C%20Salvador%2C%20BA" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="salvador" data-cat="beachclub">
@@ -3643,14 +3643,14 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.54">Baladas</span>
             <h4>A Borracharia</h4>
             <div class="dest-addr">Bahia (Salvador) · Rua Conselheiro Pedro Luiz, 101, Rio Vermelho, Salvador, BA</div>
-            <p>Borracharia de dia, balada eclética à noite — point clássico do bairro.</p>
+            <p>Borracharia de dia, balada eclética à noite, point clássico do bairro.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=A%20Borracharia%2C%20Rua%20Conselheiro%20Pedro%20Luiz%2C%20101%2C%20Rio%20Vermelho%2C%20Salvador%2C%20BA" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="ba" data-cat="restaurante">
             <span class="dest-cat-tag" data-i18n="x.310">Restaurantes</span>
             <h4>Don Julio</h4>
             <div class="dest-addr">Argentina (Buenos Aires) · Guatemala 4699, Palermo Soho, Buenos Aires, Argentina</div>
-            <p>Parrilla com carne maturada — 3º no Latin America&#x27;s 50 Best 2025 (Nº1 em 2020/2024).</p>
+            <p>Parrilla com carne maturada, 3º no Latin America&#x27;s 50 Best 2025 (Nº1 em 2020/2024).</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Don%20Julio%2C%20Guatemala%204699%2C%20Palermo%20Soho%2C%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="ba" data-cat="restaurante">
@@ -3664,14 +3664,14 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.53">Praias</span>
             <h4>Mar del Plata, Argentina</h4>
             <div class="dest-addr">Argentina (Buenos Aires) · Mar del Plata, Argentina</div>
-            <p>Destino de praia tradicional dos porteños há gerações — fora da cidade (~400km).</p>
+            <p>Destino de praia tradicional dos porteños há gerações, fora da cidade (~400km).</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Mar%20del%20Plata%2C%20Argentina%2C%20Mar%20del%20Plata%2C%20Argentina" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="ba" data-cat="praia">
             <span class="dest-cat-tag" data-i18n="x.53">Praias</span>
             <h4>Punta del Este, Uruguai</h4>
             <div class="dest-addr">Argentina (Buenos Aires) · Punta del Este, Uruguai</div>
-            <p>Praias Mansa e Brava, muito frequentado por argentinos no verão — fora do país.</p>
+            <p>Praias Mansa e Brava, muito frequentado por argentinos no verão, fora do país.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Punta%20del%20Este%2C%20Uruguai%2C%20Punta%20del%20Este%2C%20Uruguai" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="ba" data-cat="aventura">
@@ -3692,7 +3692,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.52">Bares</span>
             <h4>Florería Atlántico</h4>
             <div class="dest-addr">Argentina (Buenos Aires) · Arroyo 872, Retiro, Buenos Aires, Argentina</div>
-            <p>Speakeasy atrás de uma floricultura — no World&#x27;s 50 Best Bars desde 2013.</p>
+            <p>Speakeasy atrás de uma floricultura, no World&#x27;s 50 Best Bars desde 2013.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Florer%C3%ADa%20Atl%C3%A1ntico%2C%20Arroyo%20872%2C%20Retiro%2C%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="ba" data-cat="bar">
@@ -3706,14 +3706,14 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.51">Beach Clubs</span>
             <h4>Crystal Bar (Alvear Icon Hotel)</h4>
             <div class="dest-addr">Argentina (Buenos Aires) · Aimé Painé 1130, Puerto Madero, Buenos Aires, Argentina</div>
-            <p>Rooftop no 32º andar, vista panorâmica do Rio da Prata — equivalente urbano.</p>
+            <p>Rooftop no 32º andar, vista panorâmica do Rio da Prata, equivalente urbano.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Crystal%20Bar%20%28Alvear%20Icon%20Hotel%29%2C%20Aim%C3%A9%20Pain%C3%A9%201130%2C%20Puerto%20Madero%2C%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="ba" data-cat="beachclub">
             <span class="dest-cat-tag" data-i18n="x.51">Beach Clubs</span>
             <h4>Trade Sky Bar</h4>
             <div class="dest-addr">Argentina (Buenos Aires) · Av. Corrientes 222, Centro, Buenos Aires, Argentina</div>
-            <p>Um dos pontos mais altos da cidade, vista 360º — equivalente urbano.</p>
+            <p>Um dos pontos mais altos da cidade, vista 360º, equivalente urbano.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Trade%20Sky%20Bar%2C%20Av.%20Corrientes%20222%2C%20Centro%2C%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="ba" data-cat="balada">
@@ -3734,7 +3734,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.318">Aeroportos</span>
             <h4>Aeroporto Executivo Catarina</h4>
             <div class="dest-addr">São Paulo · São Roque, São Paulo, SP</div>
-            <p>Hub privado de aviação executiva a ~35min de carro (ou 15min de helicóptero) da capital — pista de 2.470m para jatos de grande porte.</p>
+            <p>Hub privado de aviação executiva a ~35min de carro (ou 15min de helicóptero) da capital, pista de 2.470m para jatos de grande porte.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Aeroporto%20Executivo%20Catarina%2C%20S%C3%A3o%20Roque%2C%20S%C3%A3o%20Paulo%2C%20SP" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="rio" data-cat="aeroporto">
@@ -3776,7 +3776,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.318">Aeroportos</span>
             <h4>Aeroporto Internacional de Navegantes</h4>
             <div class="dest-addr">Balneário Camboriú · Navegantes, SC</div>
-            <p>Recebe jatos executivos com regularidade (FBO próprio) — a ~35min de Balneário Camboriú.</p>
+            <p>Recebe jatos executivos com regularidade (FBO próprio), a ~35min de Balneário Camboriú.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20de%20Navegantes%2C%20Navegantes%2C%20SC" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="floripa" data-cat="aeroporto">
@@ -3795,14 +3795,14 @@ html.dark .drawer-panel { background: var(--sand-200); }
           </article>
           <article class="dest-card" data-city="bh" data-cat="aeroporto">
             <span class="dest-cat-tag" data-i18n="x.318">Aeroportos</span>
-            <h4>Aeroporto da Pampulha — Carlos Drummond de Andrade</h4>
+            <h4>Aeroporto da Pampulha, Carlos Drummond de Andrade</h4>
             <div class="dest-addr">Belo Horizonte · Belo Horizonte, MG</div>
             <p>O aeroporto mais movimentado do Brasil em aviação executiva de asa fixa, com quase 30 hangares em operação.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Aeroporto%20da%20Pampulha%20%E2%80%94%20Carlos%20Drummond%20de%20Andrade%2C%20Belo%20Horizonte%2C%20MG" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="pdg" data-cat="aeroporto">
             <span class="dest-cat-tag" data-i18n="x.318">Aeroportos</span>
-            <h4>Aeroporto Internacional do Recife/Guararapes — Gilberto Freyre</h4>
+            <h4>Aeroporto Internacional do Recife/Guararapes, Gilberto Freyre</h4>
             <div class="dest-addr">Porto de Galinhas · Recife, PE</div>
             <p>A ~1h de Porto de Galinhas, com FBO dedicado a aeronaves executivas.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20do%20Recife/Guararapes%20%E2%80%94%20Gilberto%20Freyre%2C%20Recife%2C%20PE" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
@@ -3811,12 +3811,12 @@ html.dark .drawer-panel { background: var(--sand-200); }
             <span class="dest-cat-tag" data-i18n="x.318">Aeroportos</span>
             <h4>Aeródromo Trancoso Rio Frade</h4>
             <div class="dest-addr">Trancoso · Trancoso, Porto Seguro, BA</div>
-            <p>Pista local que recebe alto volume de jatinhos na alta temporada — recomendamos reserva antecipada de vaga.</p>
+            <p>Pista local que recebe alto volume de jatinhos na alta temporada, recomendamos reserva antecipada de vaga.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Aer%C3%B3dromo%20Trancoso%20Rio%20Frade%2C%20Trancoso%2C%20Porto%20Seguro%2C%20BA" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
           </article>
           <article class="dest-card" data-city="salvador" data-cat="aeroporto">
             <span class="dest-cat-tag" data-i18n="x.318">Aeroportos</span>
-            <h4>Aeroporto Internacional de Salvador — Deputado Luís Eduardo Magalhães</h4>
+            <h4>Aeroporto Internacional de Salvador, Deputado Luís Eduardo Magalhães</h4>
             <div class="dest-addr">Bahia (Salvador) · Salvador, BA</div>
             <p>Principal aeroporto da Bahia, com estrutura para aviação executiva.</p>
             <a class="dest-map" href="https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20de%20Salvador%20%E2%80%94%20Deputado%20Lu%C3%ADs%20Eduardo%20Magalh%C3%A3es%2C%20Salvador%2C%20BA" target="_blank" rel="noopener" data-i18n="x.316">Ver no mapa</a>
@@ -3964,11 +3964,11 @@ html.dark .drawer-panel { background: var(--sand-200); }
           </details>
           <details class="faq-item">
             <summary data-i18n="x.403">Vocês ajudam com chegada de jato ou helicóptero em aeroportos do Brasil?</summary>
-            <p class="faq-answer" data-i18n="x.404">Você pode solicitar apoio para organizar a chegada em aeroportos no Brasil, inclusive de jato ou helicóptero. A cobertura, os serviços disponíveis e os detalhes dependem de confirmação para o aeroporto, a data e o tipo de chegada — o envio do pedido não garante pouso, vaga, hangar, acesso restrito ou disponibilidade.</p>
+            <p class="faq-answer" data-i18n="x.404">Você pode solicitar apoio para organizar a chegada em aeroportos no Brasil, inclusive de jato ou helicóptero. A cobertura, os serviços disponíveis e os detalhes dependem de confirmação para o aeroporto, a data e o tipo de chegada, o envio do pedido não garante pouso, vaga, hangar, acesso restrito ou disponibilidade.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="x.405">Como funcionam os critérios da curadoria?</summary>
-            <p class="faq-answer" data-i18n="x.406">Nossas recomendações são escolhas selecionadas pela nossa equipe, baseadas em experiência direta e conhecimento local — não são um ranking oficial. Quando há vínculo comercial com um estabelecimento, isso é identificado como tal; o restante são indicações editoriais.</p>
+            <p class="faq-answer" data-i18n="x.406">Nossas recomendações são escolhas selecionadas pela nossa equipe, baseadas em experiência direta e conhecimento local, não são um ranking oficial. Quando há vínculo comercial com um estabelecimento, isso é identificado como tal; o restante são indicações editoriais.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="x.407">As fotos do site são do Instagram de vocês?</summary>
@@ -4102,7 +4102,7 @@ html.dark .drawer-panel { background: var(--sand-200); }
         </div>
         <div style="padding:16px clamp(28px,6vw,80px) 0;">
           <span style="font-family:var(--mono);font-size:10px;letter-spacing:.04em;color:rgba(245,239,229,.4);display:block;margin-bottom:8px;" data-i18n="x.400">Nossa base · Trancoso, Porto Seguro, BA</span>
-          <iframe title="Mapa — Trancoso, Porto Seguro, BA" src="https://maps.google.com/maps?q=Trancoso%2C%20Porto%20Seguro%2C%20BA&z=12&output=embed" width="100%" height="200" style="border:0;border-radius:12px;max-width:640px;filter:grayscale(.2) contrast(1.05);" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <iframe title="Mapa, Trancoso, Porto Seguro, BA" src="https://maps.google.com/maps?q=Trancoso%2C%20Porto%20Seguro%2C%20BA&z=12&output=embed" width="100%" height="200" style="border:0;border-radius:12px;max-width:640px;filter:grayscale(.2) contrast(1.05);" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:.04em;color:rgba(245,239,229,.35);padding:8px clamp(28px,6vw,80px) 8px;" data-i18n="x.259">
           Toca Concierge é uma marca do grupo Toca Experience · Toca Experience Inova Simples (I.S.) · CNPJ 68.662.845/0001-86 · Trancoso, Porto Seguro, BA
@@ -4338,7 +4338,7 @@ document.querySelectorAll('.state-filter-btn').forEach(btn => {
 });
 
 /* Guia de Destinos: dois filtros independentes (cidade + categoria)
-   que se combinam com AND — um card só aparece se bater nos dois. */
+   que se combinam com AND, um card só aparece se bater nos dois. */
 (function () {
   const grid = document.getElementById('destGrid');
   if (!grid) return;
@@ -4435,7 +4435,7 @@ const i18n = {
     'x.39': "Casas e villas de alto padrão com equipe dedicada: chefs, camareiras, barman e muito mais.",
     'x.40': "← O que Fazemos",
     'x.41': "Sobre →",
-    'x.42': "Uma curadoria real, construída destino por destino — sem preço fixo, porque cada experiência é sob consulta.",
+    'x.42': "Uma curadoria real, construída destino por destino, sem preço fixo, porque cada experiência é sob consulta.",
     'x.43': "Restaurantes recomendados · Zona Sul, Rio de Janeiro",
     'x.44': "<b style=\"color:var(--ink);\">Marius Degustare</b> · Copacabana · frutos do mar",
     'x.45': "<b style=\"color:var(--ink);\">Zazá Bistrô Tropical</b> · Ipanema · bistrô tropical",
@@ -4453,13 +4453,13 @@ const i18n = {
     'x.318': "Aeroportos <span class=\"count\">14</span>",
     'x.319': "Explore por categoria",
     'x.320': "Da mesa ao heliponto, curadoria para cada momento.",
-    'x.321': "Da primeira reserva ao pouso do seu jato particular — explore por categoria e veja como cuidamos de cada detalhe, cidade por cidade.",
+    'x.321': "Da primeira reserva ao pouso do seu jato particular, explore por categoria e veja como cuidamos de cada detalhe, cidade por cidade.",
     'x.322': "Restaurantes",
     'x.323': "Mesas em casas assinadas e clássicos locais, em cada cidade que atendemos.",
     'x.324': "Praias",
     'x.325': "As praias e piscinas naturais mais bonitas, do Rio a Trancoso.",
     'x.326': "Aventuras",
-    'x.327': "Parapente, helicóptero, mergulho e trilha — adrenalina sob medida.",
+    'x.327': "Parapente, helicóptero, mergulho e trilha, adrenalina sob medida.",
     'x.328': "Bares",
     'x.329': "De botecos históricos a coquetelarias premiadas internacionalmente.",
     'x.330': "Beach Clubs",
@@ -4472,7 +4472,7 @@ const i18n = {
     'x.312': "Todas as cidades",
     'x.313': "Guia de destinos",
     'x.314': "Da nossa casa a onde você estiver.",
-    'x.315': "Seleção real de estabelecimentos por cidade, feita pela nossa curadoria — sem preço fixo e sem clichê, porque cada experiência é sob consulta e sob medida.",
+    'x.315': "Seleção real de estabelecimentos por cidade, feita pela nossa curadoria, sem preço fixo e sem clichê, porque cada experiência é sob consulta e sob medida.",
     'x.316': "Ver no mapa",
     'x.317': "Nenhum resultado para esse filtro.",
     'x.118': "← Curadoria",
@@ -4586,9 +4586,9 @@ const i18n = {
     'x.401': "O envio do formulário já confirma minha reserva?",
     'x.402': "Não. O envio é um pedido de orçamento e disponibilidade. A reserva só é confirmada depois que nossa equipe retorna com o plano e a confirmação explícita.",
     'x.403': "Vocês ajudam com chegada de jato ou helicóptero em aeroportos do Brasil?",
-    'x.404': "Você pode solicitar apoio para organizar a chegada em aeroportos no Brasil, inclusive de jato ou helicóptero. A cobertura, os serviços disponíveis e os detalhes dependem de confirmação para o aeroporto, a data e o tipo de chegada — o envio do pedido não garante pouso, vaga, hangar, acesso restrito ou disponibilidade.",
+    'x.404': "Você pode solicitar apoio para organizar a chegada em aeroportos no Brasil, inclusive de jato ou helicóptero. A cobertura, os serviços disponíveis e os detalhes dependem de confirmação para o aeroporto, a data e o tipo de chegada, o envio do pedido não garante pouso, vaga, hangar, acesso restrito ou disponibilidade.",
     'x.405': "Como funcionam os critérios da curadoria?",
-    'x.406': "Nossas recomendações são escolhas selecionadas pela nossa equipe, baseadas em experiência direta e conhecimento local — não são um ranking oficial. Quando há vínculo comercial com um estabelecimento, isso é identificado como tal; o restante são indicações editoriais.",
+    'x.406': "Nossas recomendações são escolhas selecionadas pela nossa equipe, baseadas em experiência direta e conhecimento local, não são um ranking oficial. Quando há vínculo comercial com um estabelecimento, isso é identificado como tal; o restante são indicações editoriais.",
     'x.407': "As fotos do site são do Instagram de vocês?",
     'x.408': "Usamos apenas fotos do nosso acervo próprio ou obtidas com autorização e crédito confirmados. Não publicamos imagens de terceiros sem permissão.",
     'x.228': "← Reservar",
@@ -4709,7 +4709,7 @@ const i18n = {
     'x.39': "Casas y villas de alto estándar con equipo dedicado: chefs, camareras, barman y mucho más.",
     'x.40': "← Lo que hacemos",
     'x.41': "Sobre →",
-    'x.42': "Una curaduría real, construida destino por destino — sin precio fijo, porque cada experiencia es bajo consulta.",
+    'x.42': "Una curaduría real, construida destino por destino, sin precio fijo, porque cada experiencia es bajo consulta.",
     'x.43': "Restaurantes recomendados · Zona Sul, Rio de Janeiro",
     'x.44': "<b style=\"color:var(--ink);\">Marius Degustare</b> · Copacabana · frutos del mar",
     'x.45': "<b style=\"color:var(--ink);\">Zazá Bistrô Tropical</b> · Ipanema · bistró tropical",
@@ -4727,13 +4727,13 @@ const i18n = {
     'x.318': "Aeropuertos <span class=\"count\">14</span>",
     'x.319': "Explora por categoría",
     'x.320': "De la mesa al helipuerto, curaduría para cada momento.",
-    'x.321': "Desde la primera reserva hasta el aterrizaje de tu jet privado — explora por categoría y descubre cómo cuidamos cada detalle, ciudad por ciudad.",
+    'x.321': "Desde la primera reserva hasta el aterrizaje de tu jet privado, explora por categoría y descubre cómo cuidamos cada detalle, ciudad por ciudad.",
     'x.322': "Restaurantes",
     'x.323': "Mesas en casas firmadas y clásicos locales, en cada ciudad donde operamos.",
     'x.324': "Playas",
     'x.325': "Las playas y piscinas naturales más bellas, desde Río hasta Trancoso.",
     'x.326': "Aventuras",
-    'x.327': "Parapente, helicóptero, buceo y senderismo — adrenalina a medida.",
+    'x.327': "Parapente, helicóptero, buceo y senderismo, adrenalina a medida.",
     'x.328': "Bares",
     'x.329': "De bodegones históricos a coctelerías premiadas internacionalmente.",
     'x.330': "Beach Clubs",
@@ -4746,7 +4746,7 @@ const i18n = {
     'x.312': "Todas las ciudades",
     'x.313': "Guía de destinos",
     'x.314': "Desde nuestra casa hasta donde estés.",
-    'x.315': "Selección real de locales por ciudad, hecha por nuestra curaduría — sin precio fijo y sin clichés, porque cada experiencia es bajo consulta y a medida.",
+    'x.315': "Selección real de locales por ciudad, hecha por nuestra curaduría, sin precio fijo y sin clichés, porque cada experiencia es bajo consulta y a medida.",
     'x.316': "Ver en el mapa",
     'x.317': "No hay resultados para este filtro.",
     'x.118': "← Curaduría",
@@ -4860,9 +4860,9 @@ const i18n = {
     'x.401': "¿Enviar el formulario ya confirma mi reserva?",
     'x.402': "No. El envío es una solicitud de presupuesto y disponibilidad. La reserva solo se confirma después de que nuestro equipo responda con el plan y la confirmación explícita.",
     'x.403': "¿Ayudan con la llegada en jet o helicóptero en aeropuertos de Brasil?",
-    'x.404': "Puedes solicitar apoyo para organizar la llegada en aeropuertos de Brasil, incluso en jet o helicóptero. La cobertura, los servicios disponibles y los detalles dependen de la confirmación para el aeropuerto, la fecha y el tipo de llegada — el envío de la solicitud no garantiza aterrizaje, plaza, hangar, acceso restringido ni disponibilidad.",
+    'x.404': "Puedes solicitar apoyo para organizar la llegada en aeropuertos de Brasil, incluso en jet o helicóptero. La cobertura, los servicios disponibles y los detalles dependen de la confirmación para el aeropuerto, la fecha y el tipo de llegada, el envío de la solicitud no garantiza aterrizaje, plaza, hangar, acceso restringido ni disponibilidad.",
     'x.405': "¿Cómo funcionan los criterios de curaduría?",
-    'x.406': "Nuestras recomendaciones son elecciones seleccionadas por nuestro equipo, basadas en experiencia directa y conocimiento local — no son un ranking oficial. Cuando existe un vínculo comercial con un establecimiento, lo identificamos como tal; el resto son indicaciones editoriales.",
+    'x.406': "Nuestras recomendaciones son elecciones seleccionadas por nuestro equipo, basadas en experiencia directa y conocimiento local, no son un ranking oficial. Cuando existe un vínculo comercial con un establecimiento, lo identificamos como tal; el resto son indicaciones editoriales.",
     'x.407': "¿Las fotos del sitio son de su Instagram?",
     'x.408': "Usamos solo fotos de nuestro propio acervo u obtenidas con autorización y crédito confirmados. No publicamos imágenes de terceros sin permiso.",
     'x.228': "← Reservar",
@@ -4986,7 +4986,7 @@ const i18n = {
     'x.39': "High-end homes and villas with dedicated staff: chefs, housekeepers, bartenders, and much more.",
     'x.40': "← What We Do",
     'x.41': "About →",
-    'x.42': "A real curation, built destination by destination — no fixed price, because every experience is on request.",
+    'x.42': "A real curation, built destination by destination, no fixed price, because every experience is on request.",
     'x.43': "Recommended restaurants · Zona Sul, Rio de Janeiro",
     'x.44': "<b style=\"color:var(--ink);\">Marius Degustare</b> · Copacabana · seafood",
     'x.45': "<b style=\"color:var(--ink);\">Zazá Bistrô Tropical</b> · Ipanema · tropical bistro",
@@ -5004,13 +5004,13 @@ const i18n = {
     'x.318': "Airports <span class=\"count\">14</span>",
     'x.319': "Explore by category",
     'x.320': "From the table to the helipad, curated for every moment.",
-    'x.321': "From the first booking to your private jet's landing — explore by category and see how we handle every detail, city by city.",
+    'x.321': "From the first booking to your private jet's landing, explore by category and see how we handle every detail, city by city.",
     'x.322': "Restaurants",
     'x.323': "Tables at signature houses and local classics, in every city we serve.",
     'x.324': "Beaches",
     'x.325': "The most beautiful beaches and natural pools, from Rio to Trancoso.",
     'x.326': "Adventures",
-    'x.327': "Paragliding, helicopter rides, diving and hiking — tailor-made adrenaline.",
+    'x.327': "Paragliding, helicopter rides, diving and hiking, tailor-made adrenaline.",
     'x.328': "Bars",
     'x.329': "From historic neighborhood bars to internationally awarded cocktail bars.",
     'x.330': "Beach Clubs",
@@ -5023,7 +5023,7 @@ const i18n = {
     'x.312': "All cities",
     'x.313': "Destination guide",
     'x.314': "From our home to wherever you are.",
-    'x.315': "A real, hand-picked selection of venues by city, curated by our team — no fixed price and no clichés, because every experience is bespoke and on request.",
+    'x.315': "A real, hand-picked selection of venues by city, curated by our team, no fixed price and no clichés, because every experience is bespoke and on request.",
     'x.316': "View on map",
     'x.317': "No results for this filter.",
     'x.118': "← Curation",
@@ -5137,9 +5137,9 @@ const i18n = {
     'x.401': "Does submitting the form already confirm my booking?",
     'x.402': "No. Submitting it is a request for a quote and availability. The booking is only confirmed once our team replies with the plan and explicit confirmation.",
     'x.403': "Do you help with jet or helicopter arrivals at airports in Brazil?",
-    'x.404': "You can request support to organize your arrival at airports in Brazil, including by jet or helicopter. Coverage, available services and details depend on confirmation for the airport, date and type of arrival — submitting the request does not guarantee landing, a parking spot, hangar, restricted access or availability.",
+    'x.404': "You can request support to organize your arrival at airports in Brazil, including by jet or helicopter. Coverage, available services and details depend on confirmation for the airport, date and type of arrival, submitting the request does not guarantee landing, a parking spot, hangar, restricted access or availability.",
     'x.405': "How do the curation criteria work?",
-    'x.406': "Our recommendations are choices selected by our team, based on direct experience and local knowledge — they are not an official ranking. When there is a commercial relationship with a venue, we identify it as such; the rest are editorial picks.",
+    'x.406': "Our recommendations are choices selected by our team, based on direct experience and local knowledge, they are not an official ranking. When there is a commercial relationship with a venue, we identify it as such; the rest are editorial picks.",
     'x.407': "Are the photos on the site from your Instagram?",
     'x.408': "We only use photos from our own collection or obtained with confirmed authorization and credit. We do not publish third-party images without permission.",
     'x.228': "← Book",
