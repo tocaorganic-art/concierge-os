@@ -18,8 +18,8 @@
     "prerender": "node scripts/prerender-head.js"
   },
   "dependencies": {
-    "@base44/sdk": "^0.8.70",
-    "@base44/vite-plugin": "^1.0.56",
+    "@base44/sdk": "^0.8.72",
+    "@base44/vite-plugin": "^1.0.57",
     "@hello-pangea/dnd": "^17.0.0",
     "@radix-ui/react-accordion": "^1.2.3",
     "@radix-ui/react-alert-dialog": "^1.1.6",
