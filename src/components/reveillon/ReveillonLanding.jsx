@@ -34,7 +34,7 @@ export default function ReveillonLanding({ siteName, utmSource, theme }) {
   const ativo = reveillonAtivo();
   const naRota = pathname === REVEILLON_PATH;
   const ehRobo = typeof navigator !== "undefined" && ROBO.test(navigator.userAgent || "");
-  const mostrar = ativo && (naRota || (pathname === "/" && !fechado && !ehRobo));
+  const mostrar = ativo && naRota && !ehRobo; // nunca tapa a home: só na rota do Réveillon
 
   // Depois do Réveillon, o endereço da categoria volta para a home
   useEffect(() => {
