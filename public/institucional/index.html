@@ -2143,6 +2143,20 @@ html.dark .drawer-panel { background: var(--sand-200); }
   .page-inner > * { min-width: 0; }
   .filters { max-width: 100%; flex-wrap: wrap; }
 }
+
+/* Bloco do ecossistema na home */
+.eco-toca{position:relative;z-index:2;flex-shrink:0;width:100%;box-sizing:border-box;padding:40px 20px;background:#1a1714;color:#f5efe5;}
+.eco-toca h2,.eco-toca p,.eco-toca ul{max-width:640px;margin-left:auto;margin-right:auto;}
+.eco-toca h2{font-size:28px;line-height:1.2;margin-top:0;margin-bottom:8px;color:#f5efe5;}
+.eco-toca p{margin-top:0;margin-bottom:20px;font-size:16px;color:#c5b8a8;}
+.eco-toca ul{list-style:none;padding:0;display:grid;gap:8px;}
+.eco-porta{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;box-sizing:border-box;padding:12px 16px;border-radius:16px;border:1px solid rgba(245,239,229,.22);color:#f5efe5;text-decoration:none;}
+.eco-porta strong{display:block;font-size:16px;line-height:1.3;}
+.eco-porta small{display:block;font-size:14px;color:#c5b8a8;}
+.eco-porta em{font-style:normal;font-size:13px;font-weight:700;flex-shrink:0;}
+.eco-porta.atual{background:#f5efe5;color:#2a2520;border-color:#f5efe5;}
+.eco-porta.atual small{color:#5b5048;}
+a.eco-porta:hover,a.eco-porta:focus-visible{border-color:#f5efe5;}
 </style>
 </head>
 <body>
@@ -2280,6 +2294,19 @@ html.dark .drawer-panel { background: var(--sand-200); }
 
         </div>
         <!-- /globe-orbit-section -->
+
+        <!-- Bloco igual nos sites do ecossistema (30/12/2026) -->
+        <section class="eco-toca" aria-labelledby="eco-toca-titulo">
+          <h2 id="eco-toca-titulo" data-i18n="eco.titulo">Tudo o que a Toca faz</h2>
+          <p data-i18n="eco.pergunta">O que você precisa agora?</p>
+          <ul>
+            <li><a class="eco-porta" href="https://agendatrancoso.com.br/agenda" target="_blank" rel="noopener"><span><strong data-i18n="eco.agenda">Ver o que acontece</strong><small>Trancoso Agenda</small></span><em aria-hidden="true">↗</em></a></li>
+            <li><a class="eco-porta" href="https://trancosoeventos.com.br/reveillon-trancoso" target="_blank" rel="noopener"><span><strong data-i18n="eco.eventos">Festas e Réveillon</strong><small>Trancoso Eventos</small></span><em aria-hidden="true">↗</em></a></li>
+            <li><div class="eco-porta atual" aria-current="page"><span><strong data-i18n="eco.concierge">Casa, equipe e transfer</strong><small>Toca Concierge</small></span><em data-i18n="eco.aqui">Você está aqui</em></div></li>
+            <li><a class="eco-porta" href="https://tocaexperience.com.br/" target="_blank" rel="noopener"><span><strong data-i18n="eco.experience">Som, DJ e casamento</strong><small>Toca Experience</small></span><em aria-hidden="true">↗</em></a></li>
+            <li><a class="eco-porta" href="https://www.trancosoresolve.com.br/?entrar=resolve" target="_blank" rel="noopener"><span><strong data-i18n="eco.resolve">Chamar um profissional</strong><small>Trancoso Resolve</small></span><em aria-hidden="true">↗</em></a></li>
+          </ul>
+        </section>
 
         <!-- Footer nav: fundo mais solido que o padrao (era .06 de opacidade) +
              blur, porque agora e sticky e fica por cima do conteudo rolando
@@ -4469,6 +4496,14 @@ const i18n = {
     'x.27': "Hóspedes de casas de temporada e residências de alto padrão",
     'x.28': "Viajantes que querem o autêntico, não o óbvio",
     'x.29': "Empresas e famílias que valorizam curadoria em qualquer cidade do Brasil",
+    'eco.titulo': "Tudo o que a Toca faz",
+    'eco.pergunta': "O que você precisa agora?",
+    'eco.aqui': "Você está aqui",
+    'eco.agenda': "Ver o que acontece",
+    'eco.eventos': "Festas e Réveillon",
+    'eco.concierge': "Casa, equipe e transfer",
+    'eco.experience': "Som, DJ e casamento",
+    'eco.resolve': "Chamar um profissional",
     'x.30': "← Anterior",
     'x.31': "Curadoria →",
     'x.32': "Roteiros Sob Medida",
@@ -4750,6 +4785,14 @@ const i18n = {
     'x.27': "Huéspedes de casas de temporada y residencias de alto estándar",
     'x.28': "Viajeros que buscan lo auténtico, no lo obvio",
     'x.29': "Empresas y familias que valoran la curaduría en cualquier ciudad de Brasil",
+    'eco.titulo': "Todo lo que hace Toca",
+    'eco.pergunta': "¿Qué necesitas ahora?",
+    'eco.aqui': "Estás aquí",
+    'eco.agenda': "Ver qué pasa",
+    'eco.eventos': "Fiestas y fin de año",
+    'eco.concierge': "Casa, equipo y transfer",
+    'eco.experience': "Sonido, DJ y bodas",
+    'eco.resolve': "Llamar a un profesional",
     'x.30': "← Anterior",
     'x.31': "Curaduría →",
     'x.32': "Itinerarios a medida",
@@ -5034,6 +5077,14 @@ const i18n = {
     'x.27': "Guests of high-end vacation homes and residences",
     'x.28': "Travelers who want the authentic, not the obvious",
     'x.29': "Companies and families who value curation in any city in Brazil",
+    'eco.titulo': "Everything Toca does",
+    'eco.pergunta': "What do you need now?",
+    'eco.aqui': "You are here",
+    'eco.agenda': "See what is on",
+    'eco.eventos': "Parties and New Year",
+    'eco.concierge': "House, staff and transfer",
+    'eco.experience': "Sound, DJ and weddings",
+    'eco.resolve': "Find a local pro",
     'x.30': "← Previous",
     'x.31': "Curation →",
     'x.32': "Tailor-made Itineraries",
