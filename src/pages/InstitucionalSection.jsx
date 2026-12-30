@@ -1,6 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
 import { dataClient } from "@/api/dataClient";
+import { avisarPedido } from "@/lib/avisoLead";
 
 // Cada item do menu do site institucional (public/institucional/index.html)
 // agora tem sua propria rota real (/Sobre, /Curadoria, etc. — ver App.jsx).
@@ -28,7 +29,10 @@ export default function InstitucionalSection({ pageIndex, title }) {
 
   // O formulário da página Reservar (dentro do iframe) grava o pedido por aqui.
   React.useEffect(() => {
-    window.__salvarLead = (dados) => dataClient.entities.Lead.create(dados);
+    window.__salvarLead = async (dados) => {
+      await dataClient.entities.Lead.create(dados);
+      avisarPedido(dados, import.meta.env);
+    };
     return () => {
       delete window.__salvarLead;
     };
