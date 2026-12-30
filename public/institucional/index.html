@@ -1072,6 +1072,22 @@ html.dark .dest-card .dest-map { color: #f5efe5; border-top-color: rgba(245,239,
   margin: 0 auto;
 }
 .reserva-copy { display: flex; flex-direction: column; gap: 20px; }
+/* com o formulário a página pode passar da altura da tela: "safe" não corta o topo */
+#pg-reserva .page-inner { justify-content: safe center; }
+.lead-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 520px; }
+.lead-form label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: rgba(245,239,229,.72); min-width: 0; }
+.lead-form input[type="text"], .lead-form input[type="tel"], .lead-form input[type="number"], .lead-form textarea {
+  width: 100%; font: inherit; font-size: 16px; color: var(--sand-50); background: rgba(245,239,229,.08);
+  border: 1px solid rgba(245,239,229,.3); border-radius: 12px; padding: 11px 14px; }
+.lead-form textarea { resize: vertical; }
+.lead-form .lead-larga { grid-column: 1 / -1; }
+.lead-form .lead-aceite { flex-direction: row; align-items: flex-start; }
+.lead-form .lead-aceite input { margin-top: 3px; }
+.lead-form button[type="submit"] { justify-content: center; background: var(--sunset); border-color: var(--sunset); color: #fff; font-size: 15px; padding: 15px 26px; }
+.lead-form button[disabled] { opacity: .6; }
+.lead-form .lead-status { font-size: 14px; }
+.lead-isca { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+@media (max-width: 520px) { .lead-form { grid-template-columns: 1fr; } }
 .reserva-copy .h-section { color: var(--sand-50); line-height: 1.08; }
 .reserva-copy .h-section em { font-style: italic; color: var(--sunset-soft); }
 .reserva-copy p { color: rgba(245,239,229,.72); font-size: 15.5px; line-height: 1.6; max-width: 52ch; }
@@ -4058,6 +4074,19 @@ html.dark .drawer-panel { background: var(--sand-200); }
               tocaconcierge.com.br. Nao inventar e-mail: usar o mesmo
               confirmado nas propostas comerciais reais.
             -->
+            <!-- Pedido pelo site: grava em leads_concierge pela página React (window.__salvarLead) -->
+            <form class="lead-form" id="lead-form" onsubmit="enviarLead(event)">
+              <label><span data-i18n="lead.nome">Seu nome *</span><input name="nome" type="text" required maxlength="120" autocomplete="name"></label>
+              <label><span data-i18n="lead.whats">WhatsApp com DDD *</span><input name="whatsapp" type="tel" required minlength="8" maxlength="30" autocomplete="tel"></label>
+              <label><span data-i18n="lead.quando">Quando</span><input name="quando" type="text" maxlength="80"></label>
+              <label><span data-i18n="lead.pessoas">Quantas pessoas</span><input name="pessoas" type="number" min="1" max="500" inputmode="numeric"></label>
+              <label class="lead-larga"><span data-i18n="lead.msg">O que você procura</span><textarea name="mensagem" rows="3" maxlength="1500"></textarea></label>
+              <div class="lead-isca" aria-hidden="true"><input name="empresa_site" type="text" tabindex="-1" autocomplete="off"></div>
+              <label class="lead-larga lead-aceite"><input name="aceite" type="checkbox" required><span data-i18n="lead.aceite">Autorizo a Toca Concierge a usar estes dados para responder meu pedido. *</span></label>
+              <button type="submit" class="btn-primary lead-larga" data-i18n="lead.enviar">Pedir meu plano</button>
+              <p class="lead-larga lead-status" id="lead-ok" role="status" hidden data-i18n="lead.ok">Pedido recebido. Se quiser adiantar, fale com a gente no WhatsApp.</p>
+              <p class="lead-larga lead-status" id="lead-erro" role="alert" hidden data-i18n="lead.erro">Não conseguimos enviar agora. Fale com a gente no WhatsApp.</p>
+            </form>
             <div class="reserva-actions">
               <a href="https://wa.me/5573998283579" class="btn-primary" target="_blank" rel="noopener">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.857L0 24l6.335-1.513A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.659-.498-5.188-1.369l-.372-.221-3.861.921.955-3.762-.243-.387A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
@@ -4280,17 +4309,21 @@ if (window.parent === window) {
 
 // Keyboard navigation
 document.addEventListener('keydown', e => {
+  if (e.target.closest && e.target.closest('#lead-form')) return;
   if (e.key === 'ArrowRight' || e.key === 'ArrowDown') goTo(Math.min(current + 1, PAGES.length - 1));
   if (e.key === 'ArrowLeft'  || e.key === 'ArrowUp')   goTo(Math.max(current - 1, 0));
 });
 
 // Touch swipe
 let touchStartX = 0, touchStartY = 0;
+let touchNoFormulario = false;
 document.addEventListener('touchstart', e => {
+  touchNoFormulario = !!(e.target.closest && e.target.closest('#lead-form'));
   touchStartX = e.touches[0].clientX;
   touchStartY = e.touches[0].clientY;
 }, { passive: true });
 document.addEventListener('touchend', e => {
+  if (touchNoFormulario) return;
   const dx = e.changedTouches[0].clientX - touchStartX;
   const dy = e.changedTouches[0].clientY - touchStartY;
   if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 50) {
@@ -4298,6 +4331,42 @@ document.addEventListener('touchend', e => {
     else         goTo(Math.max(current - 1, 0));
   }
 }, { passive: true });
+
+/* ═══════════════════════════════════════════════════
+   PEDIDO PELO SITE
+═══════════════════════════════════════════════════ */
+async function enviarLead(ev) {
+  ev.preventDefault();
+  const form = ev.target;
+  const botao = form.querySelector('button[type="submit"]');
+  const ok = document.getElementById('lead-ok');
+  const erro = document.getElementById('lead-erro');
+  if (botao.disabled) return;
+  const d = new FormData(form);
+  ok.hidden = true;
+  erro.hidden = true;
+  if (d.get('empresa_site')) { form.reset(); ok.hidden = false; return; } // robô
+  botao.disabled = true;
+  try {
+    const salvar = window.parent !== window && window.parent.__salvarLead;
+    if (!salvar) throw new Error('sem página principal');
+    await salvar({
+      nome: String(d.get('nome') || '').trim(),
+      whatsapp: String(d.get('whatsapp') || '').trim(),
+      quando: String(d.get('quando') || '').trim(),
+      pessoas: String(d.get('pessoas') || '').trim(),
+      mensagem: String(d.get('mensagem') || '').trim(),
+      consentimento: d.get('aceite') === 'on',
+      idioma: document.documentElement.lang,
+    });
+    form.reset();
+    ok.hidden = false;
+  } catch (e) {
+    erro.hidden = false;
+  } finally {
+    botao.disabled = false;
+  }
+}
 
 /* ═══════════════════════════════════════════════════
    FILTERS
@@ -4635,6 +4704,15 @@ const i18n = {
     'about.eyebrow':'03 · Sobre','about.title':'A Toca nasceu de duas certezas.',
     'faq.eyebrow':'08 · FAQ','faq.title':'Perguntas frequentes.',
     'final.title':'Comece a sua estadia <em>antes da chegada.</em>',
+    'lead.nome': "Seu nome *",
+    'lead.whats': "WhatsApp com DDD *",
+    'lead.quando': "Quando",
+    'lead.pessoas': "Quantas pessoas",
+    'lead.msg': "O que você procura",
+    'lead.aceite': "Autorizo a Toca Concierge a usar estes dados para responder meu pedido. *",
+    'lead.enviar': "Pedir meu plano",
+    'lead.ok': "Pedido recebido. Se quiser adiantar, fale com a gente no WhatsApp.",
+    'lead.erro': "Não conseguimos enviar agora. Fale com a gente no WhatsApp.",
     'final.lede':'Conte-nos sobre o seu grupo, datas e o que normalmente o faz feliz numa viagem. Devolvemos um plano em até 48 horas sem compromisso.',
     'pillar.1.title':'Gastronomia','pillar.1.desc':'Mesas-conceito, fogo a lenha, frutos do mar do dia. Do bar de bairro ao chef premiado.','pillar.1.count':'48 endereços',
     'pillar.2.title':'Praias & Mar','pillar.2.desc':'Enseadas reservadas, beach clubs com vista, mergulhos guiados e travessias de barco.','pillar.2.count':'23 endereços',
@@ -4910,6 +4988,15 @@ const i18n = {
     'about.tl4.text':'Más de 100 clientes satisfechos en todo el mundo, atendidos en 15 países. El mismo principio: cada huésped merece un plan hecho para él.',
     'faq.eyebrow':'08 · FAQ','faq.title':'Preguntas frecuentes.',
     'final.title':'Comienza tu estadía <em>antes de llegar.</em>',
+    'lead.nome': "Tu nombre *",
+    'lead.whats': "WhatsApp con código de área *",
+    'lead.quando': "Cuándo",
+    'lead.pessoas': "Cuántas personas",
+    'lead.msg': "Qué estás buscando",
+    'lead.aceite': "Autorizo a Toca Concierge a usar estos datos para responder mi pedido. *",
+    'lead.enviar': "Pedir mi plan",
+    'lead.ok': "Pedido recibido. Si quieres adelantar, escríbenos por WhatsApp.",
+    'lead.erro': "No pudimos enviarlo ahora. Escríbenos por WhatsApp.",
     'final.lede':'Cuéntanos sobre tu grupo, fechas y lo que normalmente te hace feliz en un viaje. Devolvemos un plan en 48 horas.',
     'pillar.1.title':'Gastronomía','pillar.1.desc':'Mesas concepto, fuego a leña, mariscos del día.','pillar.1.count':'48 lugares',
     'pillar.2.title':'Playas & Mar','pillar.2.desc':'Caletas reservadas, beach clubs con vista, buceos guiados.','pillar.2.count':'23 lugares',
@@ -5185,6 +5272,15 @@ const i18n = {
     'about.tl4.text':'More than 100 satisfied clients around the world, served across 15 countries. The same principle: every guest deserves a plan made for them.',
     'faq.eyebrow':'08 · FAQ','faq.title':'Frequently asked.',
     'final.title':'Start your stay <em>before you arrive.</em>',
+    'lead.nome': "Your name *",
+    'lead.whats': "WhatsApp with country code *",
+    'lead.quando': "When",
+    'lead.pessoas': "How many people",
+    'lead.msg': "What are you looking for",
+    'lead.aceite': "I allow Toca Concierge to use these details to answer my request. *",
+    'lead.enviar': "Get my plan",
+    'lead.ok': "Request received. To move faster, message us on WhatsApp.",
+    'lead.erro': "We couldn't send it right now. Please message us on WhatsApp.",
     'final.lede':'Tell us about your group, dates and what usually makes you happy on a trip. We deliver a plan within 48 hours.',
     'pillar.1.title':'Gastronomy','pillar.1.desc':'Signature kitchens, wood fire, the day\'s catch. From neighbourhood bars to award-winning chefs.','pillar.1.count':'48 places',
     'pillar.2.title':'Beaches & Sea','pillar.2.desc':'Hidden coves, beach clubs with a view, guided dives and boat crossings.','pillar.2.count':'23 places',

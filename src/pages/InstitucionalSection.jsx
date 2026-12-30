@@ -1,5 +1,6 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
+import { dataClient } from "@/api/dataClient";
 
 // Cada item do menu do site institucional (public/institucional/index.html)
 // agora tem sua propria rota real (/Sobre, /Curadoria, etc. — ver App.jsx).
@@ -24,6 +25,14 @@ export default function InstitucionalSection({ pageIndex, title }) {
       delete window.__institucionalNavigate;
     };
   }, [navigate]);
+
+  // O formulário da página Reservar (dentro do iframe) grava o pedido por aqui.
+  React.useEffect(() => {
+    window.__salvarLead = (dados) => dataClient.entities.Lead.create(dados);
+    return () => {
+      delete window.__salvarLead;
+    };
+  }, []);
 
   React.useEffect(() => {
     document.title = title;

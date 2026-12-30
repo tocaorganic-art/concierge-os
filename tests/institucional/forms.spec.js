@@ -1,36 +1,28 @@
 import { test, expect } from '@playwright/test';
 import { openRoute } from './helpers.js';
 
-// Formulários: a pré-inspeção (grep em todo o arquivo) não encontrou NENHUM
-// elemento <form>, <input>, <textarea> ou <select> no site institucional —
-// em nenhuma das 8 páginas, incluindo "Reservar" e "Proposta". A página
-// "Reservar" tem um texto que SUGERE um formulário de contato ("Conte-nos
-// sobre o seu grupo, datas e o que normalmente o faz feliz numa viagem"),
-// mas a ação real ali é só um conjunto de links (WhatsApp, e-mail,
-// Instagram, painel) — não existe captura de lead no próprio site.
-//
-// Este arquivo não testa "o formulário" porque não há formulário. Em vez
-// disso, documenta e trava esse estado: confirma a ausência real de campos
-// de formulário em todo o documento, e confirma que os links que SUBSTITUEM
-// o formulário na prática (CTAs da página Reservar) são reais e funcionais,
-// não placeholders quebrados (href="#" sem onclick, etc.).
+// A página "Reservar" tem um único formulário de pedido (grava em leads_concierge
+// pela página React, via window.__salvarLead) e, abaixo, os links de contato.
 
 test.describe('Formulários', () => {
-  test('não existe nenhum <form>/<input>/<textarea>/<select> em nenhuma das 8 páginas', async ({ page }) => {
-    const frame = await openRoute(page, '/');
-    const counts = await frame.evaluate(() => ({
-      form: document.querySelectorAll('form').length,
-      input: document.querySelectorAll('input').length,
-      textarea: document.querySelectorAll('textarea').length,
-      select: document.querySelectorAll('select').length,
-    }));
-    // Achado a reportar a Tony: a cópia da página Reservar promete "conte-nos
-    // sobre o seu grupo" mas não há nenhum campo on-site pra isso — só links
-    // de saída (WhatsApp/e-mail/Instagram). Ver tests/institucional/forms.spec.js.
-    expect(counts).toEqual({ form: 0, input: 0, textarea: 0, select: 0 });
+  test('o pedido preenchido em Reservar chega à gravação', async ({ page }) => {
+    const frame = await openRoute(page, '/Reservar');
+    await page.evaluate(() => {
+      window.__salvarLead = (dados) => {
+        window.__pedido = { ...dados };
+        return Promise.resolve();
+      };
+    });
+    await frame.fill('#lead-form input[name="nome"]', 'Pessoa Teste');
+    await frame.fill('#lead-form input[name="whatsapp"]', '73999990000');
+    await frame.check('#lead-form input[name="aceite"]');
+    await frame.click('#lead-form button[type="submit"]');
+    await expect(frame.locator('#lead-ok')).toBeVisible();
+    const pedido = await page.evaluate(() => window.__pedido);
+    expect(pedido).toMatchObject({ nome: 'Pessoa Teste', whatsapp: '73999990000', consentimento: true });
   });
 
-  test('a página Reservar, apesar de não ter formulário, tem CTAs reais e funcionais (não placeholders)', async ({ page }) => {
+  test('a página Reservar, além do formulário, tem CTAs reais e funcionais (não placeholders)', async ({ page }) => {
     const frame = await openRoute(page, '/Reservar');
     const ctas = await frame.evaluate(() =>
       Array.from(document.querySelectorAll('.reserva-actions a')).map((a) => ({
