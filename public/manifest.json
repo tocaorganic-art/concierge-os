@@ -6,8 +6,8 @@
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0E1116",
-  "theme_color": "#C9A84C",
+  "background_color": "#241D16",
+  "theme_color": "#241D16",
   "categories": [
     "business",
     "productivity",
@@ -17,21 +17,15 @@
   "dir": "ltr",
   "icons": [
     {
-      "src": "/icon-app.jpg",
-      "sizes": "1024x1024",
-      "type": "image/jpeg",
+      "src": "/favicon.svg?v=20261231",
+      "sizes": "any",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "/icon-app.jpg",
-      "sizes": "1024x1024",
-      "type": "image/jpeg",
-      "purpose": "any"
-    },
-    {
-      "src": "/icon-app.jpg",
-      "sizes": "1024x1024",
-      "type": "image/jpeg",
+      "src": "/favicon.svg?v=20261231",
+      "sizes": "any",
+      "type": "image/svg+xml",
       "purpose": "maskable"
     }
   ]
