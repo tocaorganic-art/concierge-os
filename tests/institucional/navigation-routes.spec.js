@@ -85,21 +85,6 @@ test.describe('Navegação por rota', () => {
     expect(page.url()).toBe(new URL('/Curadoria', baseURL).toString());
   });
 
-  test('link "Acessar o painel" sai do iframe (não navega só por dentro dele)', async ({ page, baseURL }, testInfo) => {
-    // O botão .theme-btn "Acessar o painel" do cabeçalho some no mobile
-    // (display:none); lá quem faz esse papel é o link dentro do
-    // menu-gaveta, que usa o mesmo target="_top" (ver os.3 links internos
-    // para /dashboard têm target="_top" — cobre os dois).
-    test.skip(testInfo.project.name === 'mobile', 'botão do cabeçalho some no mobile; equivalente é o link do drawer');
-    await page.goto('/Sobre', { waitUntil: 'networkidle' });
-    const frame = await getFrame(page);
-    await frame.click('.theme-btn[aria-label="Acessar o painel"]');
-    await page.waitForTimeout(500);
-    // Sem sessão, ProtectedRoute redireciona /dashboard -> /login.
-    expect(page.url()).toBe(new URL('/login', baseURL).toString());
-    expect(await page.$('iframe')).toBeNull();
-  });
-
   test('links externos (WhatsApp, Instagram, mapas) abrem com target="_blank" e rel="noopener"', async ({ page }) => {
     const frame = await openRoute(page, '/Reservar');
     const externalLinks = await frame.evaluate(() =>
@@ -116,12 +101,11 @@ test.describe('Navegação por rota', () => {
     }
   });
 
-  test('os 3 links internos para /dashboard têm target="_top" (não ficam presos no iframe)', async ({ page }) => {
+  test('o site não aponta mais para painel nem login (vitrine pública)', async ({ page }) => {
     const frame = await openRoute(page, '/');
-    const dashboardLinks = await frame.evaluate(() =>
-      Array.from(document.querySelectorAll('a[href="/dashboard"]')).map((a) => a.getAttribute('target'))
+    const links = await frame.evaluate(() =>
+      Array.from(document.querySelectorAll('a[href="/dashboard"], a[href="/login"], a[href="/register"]')).length
     );
-    expect(dashboardLinks.length).toBeGreaterThanOrEqual(1);
-    for (const target of dashboardLinks) expect(target).toBe('_top');
+    expect(links).toBe(0);
   });
 });

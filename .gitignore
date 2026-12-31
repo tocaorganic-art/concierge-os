@@ -42,3 +42,6 @@ base44/.app.jsonc
 
 # Cache do pnpm: nunca versionar (28.798 arquivos pesavam o repo e o sync com o Base44)
 .pnpm-store/
+
+# Cache local do Firebase CLI
+.firebase/
