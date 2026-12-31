@@ -17,7 +17,7 @@ import { avisarPedido } from "@/lib/avisoLead";
 // useNavigate() do React Router — assim o historico/URL do navegador fica
 // sob controle de uma unica fonte de verdade (o Router), em vez de um
 // history.pushState cru feito de dentro do iframe.
-export default function InstitucionalSection({ pageIndex, title }) {
+export default function InstitucionalSection({ pageIndex, title, h1 }) {
   const navigate = useNavigate();
 
   React.useEffect(() => {
@@ -43,18 +43,22 @@ export default function InstitucionalSection({ pageIndex, title }) {
   }, [title]);
 
   return (
-    <iframe
-      key={pageIndex}
-      src={`/institucional/index.html?page=${pageIndex}`}
-      title={title}
-      style={{
-        position: "fixed",
-        inset: 0,
-        width: "100%",
-        height: "100%",
-        border: "0",
-        display: "block",
-      }}
-    />
+    <>
+      {/* O texto visível vive no iframe; este H1 nomeia a rota para leitores de tela e buscadores */}
+      <h1 className="sr-only">{h1}</h1>
+      <iframe
+        key={pageIndex}
+        src={`/institucional/index.html?page=${pageIndex}`}
+        title={title}
+        style={{
+          position: "fixed",
+          inset: 0,
+          width: "100%",
+          height: "100%",
+          border: "0",
+          display: "block",
+        }}
+      />
+    </>
   );
 }
