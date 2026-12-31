@@ -8,6 +8,10 @@
 
 <html lang="pt">
 <head>
+<script id="volta-para-o-site">
+  // Aberta direto em /institucional, sem o site em volta, o pedido não seria gravado.
+  if (window.parent === window && location.pathname === '/institucional') location.replace('/' + location.search + location.hash);
+</script>
 <meta charset="utf-8"/>
 <meta name="description" content="Concierge de luxo em Trancoso: villas e casas de alto padrão com equipe dedicada, chef particular, transfers, beach clubs e experiências exclusivas no Quadrado e no litoral de Porto Seguro.">
 <meta name="keywords" content="concierge Trancoso, concierge de luxo Trancoso, villa de alto padrão em Trancoso, casa com equipe em Trancoso, experiências exclusivas Trancoso, Quadrado de Trancoso, Porto Seguro Bahia, turismo de luxo na Bahia">
