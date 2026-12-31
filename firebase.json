@@ -52,6 +52,7 @@
       {
         "source": "**",
         "headers": [
+          { "key": "Content-Security-Policy", "value": "default-src https: data: blob: 'unsafe-inline' 'unsafe-eval'; connect-src https: wss:; object-src 'none'; base-uri 'self'; frame-ancestors 'self' https://tocaexperience.com.br https://www.tocaexperience.com.br https://trancosoresolve.com.br https://www.trancosoresolve.com.br https://tocaconcierge.com.br https://www.tocaconcierge.com.br; upgrade-insecure-requests" },
           {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
