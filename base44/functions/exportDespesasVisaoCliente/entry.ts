@@ -150,7 +150,7 @@ export default async function (req: Request) {
       method: 'POST',
       headers,
       body: JSON.stringify({
-        properties: { title: `Toca Concierge — Despesas x Pago e Visão do Cliente (${hojeBr})` },
+        properties: { title: `Toca Concierge, Despesas x Pago e Visão do Cliente (${hojeBr})` },
       }),
       signal: AbortSignal.timeout(20000),
     });

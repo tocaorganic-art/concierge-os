@@ -34,15 +34,15 @@ const PublicApp = () => (
         <Route path={REVEILLON_PATH} element={<div />} />
         <Route path="/" element={<InstitucionalSection pageIndex={0} title="Toca Concierge" />} />
         <Route path="/institucional" element={<InstitucionalSection pageIndex={0} title="Toca Concierge" />} />
-        <Route path="/Curadoria" element={<InstitucionalSection pageIndex={1} title="Toca Concierge — Curadoria" />} />
-        <Route path="/Sobre" element={<InstitucionalSection pageIndex={2} title="Toca Concierge — Sobre" />} />
-        <Route path="/Nossas-Experiencias" element={<InstitucionalSection pageIndex={3} title="Toca Concierge — Nossas Experiências" />} />
-        <Route path="/Nosso-Publico" element={<InstitucionalSection pageIndex={4} title="Toca Concierge — Nosso Público" />} />
-        <Route path="/Proposta" element={<InstitucionalSection pageIndex={5} title="Toca Concierge — Proposta" />} />
-        <Route path="/Reservar" element={<InstitucionalSection pageIndex={6} title="Toca Concierge — Reservar" />} />
+        <Route path="/Curadoria" element={<InstitucionalSection pageIndex={1} title="Toca Concierge, Curadoria" />} />
+        <Route path="/Sobre" element={<InstitucionalSection pageIndex={2} title="Toca Concierge, Sobre" />} />
+        <Route path="/Nossas-Experiencias" element={<InstitucionalSection pageIndex={3} title="Toca Concierge, Nossas Experiências" />} />
+        <Route path="/Nosso-Publico" element={<InstitucionalSection pageIndex={4} title="Toca Concierge, Nosso Público" />} />
+        <Route path="/Proposta" element={<InstitucionalSection pageIndex={5} title="Toca Concierge, Proposta" />} />
+        <Route path="/Reservar" element={<InstitucionalSection pageIndex={6} title="Toca Concierge, Reservar" />} />
         <Route path="/About" element={<About />} />
         <Route path="/Contact" element={<Contact />} />
-        <Route path="/FAQ" element={<InstitucionalSection pageIndex={7} title="Toca Concierge — FAQ" />} />
+        <Route path="/FAQ" element={<InstitucionalSection pageIndex={7} title="Toca Concierge, FAQ" />} />
         <Route path="*" element={<PageNotFound />} />
       </Routes>
     </Suspense>

@@ -88,7 +88,7 @@ export default async function (req) {
       alertas.push({
         tipo: 'proposta',
         id: p.id,
-        titulo: `${p.client_nome} — ${p.destino}`,
+        titulo: `${p.client_nome}: ${p.destino}`,
         cliente: p.client_nome,
         prazo: p.data_chegada,
         dias,
@@ -113,7 +113,7 @@ export default async function (req) {
       const corpo = [
         `${alertas.length} item(ns) perto do prazo:`,
         '',
-        ...alertas.map((a) => `- [${a.tipo === 'tarefa' ? 'Tarefa' : 'Proposta'}] ${a.titulo}${a.cliente ? ` (cliente: ${a.cliente})` : ''} — ${a.rotulo} (${a.prazo})`),
+        ...alertas.map((a) => `- [${a.tipo === 'tarefa' ? 'Tarefa' : 'Proposta'}] ${a.titulo}${a.cliente ? ` (cliente: ${a.cliente})` : ''}: ${a.rotulo} (${a.prazo})`),
         '',
         'Acesse o Toca OS para agir: https://tocaconciergeos.base44.app'
       ].join('\n');
@@ -122,9 +122,9 @@ export default async function (req) {
       for (const to of destinatarios) {
         await base44.asServiceRole.integrations.Core.SendEmail({
           to,
-          subject: `[INTERNO] Alerta de prazo — ${alertas.length} item(ns) exigem atenção`,
+          subject: `[INTERNO] Alerta de prazo: ${alertas.length} item(ns) exigem atenção`,
           body: corpo,
-          from_name: 'Toca Concierge OS — Alerta interno'
+          from_name: 'Toca Concierge OS, Alerta interno'
         });
         enviados += 1;
       }
