@@ -1,5 +1,5 @@
 import React from "react";
-import { Mail, Instagram, MapPin, MessageCircle } from "lucide-react";
+import { Instagram, MapPin, MessageCircle } from "lucide-react";
 import PublicShell from "@/components/public/PublicShell";
 
 const CONTATOS = [
@@ -9,13 +9,6 @@ const CONTATOS = [
     value: "+55 73 99828-3579",
     href: "https://wa.me/5573998283579",
     external: true,
-  },
-  {
-    icon: Mail,
-    label: "E-mail",
-    value: "contato@tocaexperience.com.br",
-    href: "mailto:contato@tocaexperience.com.br",
-    external: false,
   },
   {
     icon: Instagram,
