@@ -44,6 +44,8 @@ function build(route) {
     .replace(/<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${url}" />`)
     .replace(/<meta name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${route.title}" />`)
     .replace(/<meta name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${route.description}" />`);
+  const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage', name: route.title, description: route.description, url, isPartOf: { '@type': 'WebSite', name: 'Toca Concierge', url: BASE + '/' } });
+  out = out.replace('</head>', `    <script type="application/ld+json">${ld}</script>\n  </head>`);
   out = comH1(out, route.h1);
   if (route.noindex) {
     out = out.replace('</head>', '    <meta name="robots" content="noindex, follow" />\n  </head>');
