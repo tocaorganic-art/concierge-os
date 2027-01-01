@@ -3,7 +3,7 @@ import { useLocation, useNavigate } from "react-router-dom";
 
 // Categoria especial "Réveillon Trancoso 2027" (decisão do Tony, 02/12/2026).
 // Mesma regra nos 3 sites do ecossistema: ao abrir a home, a primeira tela é a
-// landing do Passaporte Réveillon, sem login. O restante do site continua igual
+// landing do Réveillon, sem login. O restante do site continua igual
 // e fica a um clique no botão "Entrar na ...". Sai do ar sozinha em 04/01/2027.
 // Código idêntico em trancoso-resolve-base, trancoso-experience e concierge-os.
 export const REVEILLON_PATH = "/reveillon-trancoso-2027";
@@ -105,7 +105,7 @@ export default function ReveillonLanding({ siteName, utmSource, theme }) {
         </button>
       </div>
       <iframe
-        title={`${REVEILLON_LABEL}: Passaporte Réveillon`}
+        title={`${REVEILLON_LABEL}: ingresso por noite`}
         src={src}
         allow="autoplay; fullscreen; clipboard-write"
         style={{ flex: 1, width: "100%", border: 0, display: "block" }}
