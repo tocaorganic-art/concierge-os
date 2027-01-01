@@ -72,6 +72,9 @@ for (const p of SHELL_ROUTES) {
   fs.writeFileSync(path.join(dir, 'index.html'), noindexShell);
 }
 // 404.html: o Firebase serve com status 404 quando nenhuma rota casa (o React mostra PageNotFound).
-fs.writeFileSync(path.join(DIST, '404.html'), noindexShell);
+// 404 sem canonical da home e com uma única meta robots
+fs.writeFileSync(path.join(DIST, '404.html'), src
+  .replace(/<link rel="canonical"[^>]*>\s*/, '')
+  .replace(/<meta name="robots"[^>]*>/, '<meta name="robots" content="noindex, follow" />'));
 fs.writeFileSync(path.join(DIST, 'index.html'), comH1(src, "Toca Concierge em Trancoso"));
 console.log(`prerender-head: ${n} rotas geradas + shells + 404.html`);
